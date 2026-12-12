@@ -1,5 +1,5 @@
 #,Service,Level,Sub-service,Micro-service,Primary keyword,Decision,Build,Best Semrush keyword,US volume/mo,KD %,Note / existing URL
-1,Emergency Water Damage Response,Service,,,emergency water damage service,Service page,Build 8,emergency water damage services,880,31,
+1,Emergency Water Damage Response,Service,,,emergency water damage service,Service page,Built 8.1,emergency water damage services,880,31,/services/emergency-water-damage/
 2,Emergency Water Damage Response,Sub-service,24/7 emergency dispatch,,24 hour water damage service,Service page,Build 11,24 hour emergency water damage restoration services,70,0,
 3,Emergency Water Damage Response,Micro-service,24/7 emergency dispatch,Call intake & triage,water damage emergency number,Guide,Build 18,water damage emergency assistance number,0,,
 4,Emergency Water Damage Response,Micro-service,24/7 emergency dispatch,After-hours dispatch,after hours water damage service,Service page,Build 12,after hours answering service for water damage restoration,20,,
@@ -64,7 +64,7 @@
 63,Water Mitigation & Structural Drying,Micro-service,Specialty drying,Attic & ceiling cavity drying,how to dry ceiling after leak,Guide,Build 17,how to dry ceiling after leak,30,23,
 64,Water Mitigation & Structural Drying,Sub-service,Antimicrobial treatment,,antimicrobial spray for water damage,Service page,Build 11,antimicrobial spray for water damage,50,22,
 65,Water Mitigation & Structural Drying,Micro-service,Antimicrobial treatment,Framing & subfloor treatment,mold prevention spray for wood,Guide,Build 16,mold prevention spray for wood,140,29,
-66,"Inspection, Assessment & Leak Detection",Service,,,water leak detection,Service page,Build 8,water leak detection,14800,61,
+66,"Inspection, Assessment & Leak Detection",Service,,,water leak detection,Service page,Built 8.1,water leak detection,14800,61,/services/water-leak-detection/
 67,"Inspection, Assessment & Leak Detection",Sub-service,Water damage inspection,,water damage inspection,Service page,Build 9,water damage inspection,1600,19,
 68,"Inspection, Assessment & Leak Detection",Micro-service,Water damage inspection,Water category rating,category 2 water damage,Guide,Build 16,category 2 water damage,170,0,
 69,"Inspection, Assessment & Leak Detection",Micro-service,Water damage inspection,Water class rating,class 3 water damage,Guide,Build 17,class 3 water damage,110,1,
@@ -102,7 +102,7 @@
 101,Burst & Frozen Pipe Water Damage,Micro-service,Line types,Main service line,main water line repair,No page (out of scope),,main water line repair,1000,10,plumbing repair; mention in parent page from the water damage side
 102,Burst & Frozen Pipe Water Damage,Micro-service,Line types,Outdoor hose bib,frozen outdoor faucet,Guide,Build 16,frozen outdoor faucet,210,24,
 103,Burst & Frozen Pipe Water Damage,Micro-service,Line types,Sprinkler line break,sprinkler line repair,No page (out of scope),,sprinkler line repair,880,25,irrigation repair; mention in parent page from the water damage side
-104,Appliance & Fixture Leak Damage,Service,,,appliance leak water damage,Service page,Build 8,appliance leak water damage cleanup,50,0,
+104,Appliance & Fixture Leak Damage,Service,,,appliance leak water damage,Service page,Built 8.1,appliance leak water damage cleanup,50,0,/services/appliance-leak-water-damage/
 105,Appliance & Fixture Leak Damage,Sub-service,Water heater,,water heater leaking,Service page,Build 9,water heater leaking,12100,32,
 106,Appliance & Fixture Leak Damage,Micro-service,Water heater,Tank leak from bottom,water heater leaking from bottom,Existing,Built,water heater leaking from bottom,4400,49,/blog/water-heater-leaking-from-bottom/
 107,Appliance & Fixture Leak Damage,Micro-service,Water heater,Relief valve discharge,water heater relief valve leaking,Guide,Build 14,water heater pressure relief valve leaking,1600,20,
@@ -154,7 +154,7 @@
 153,Flood Damage Restoration,Micro-service,Flooded structures,Flooded first floor,house flooded what to do,Guide,Build 16,house flooded what to do,140,14,
 154,Flood Damage Restoration,Sub-service,Flood claim documentation,,flood insurance claim,Guide,Build 15,flood insurance claim,390,31,
 155,Flood Damage Restoration,Micro-service,Flood claim documentation,NFIP claims,nfip claim,Guide,Build 17,nfip flood claims,70,,
-156,Basement & Crawl Space Water Damage,Service,,,basement flooding,Service page,Build 8,flooded basement,14800,33,
+156,Basement & Crawl Space Water Damage,Service,,,basement flooding,Service page,Built 8.1,flooded basement,14800,33,/services/basement-flooding/
 157,Basement & Crawl Space Water Damage,Sub-service,Basement flooding,,flooded basement cleanup,Service page,Build 9,flooded basement cleanup,4400,28,
 158,Basement & Crawl Space Water Damage,Micro-service,Basement flooding,Sump pump failure cleanup,sump pump failure,Existing,Built,sump pump failure,880,44,/blog/sump-pump-failure/
 159,Basement & Crawl Space Water Damage,Micro-service,Basement flooding,Floor drain backup,basement floor drain backing up,Guide,Build 14,basement floor drain backing up,720,12,
@@ -219,7 +219,7 @@
 218,Mold Remediation,Micro-service,Mold by area,Basement mold,basement mold removal,Service page,Build 9,basement mold removal,5400,39,
 219,Mold Remediation,Micro-service,Mold by area,Bathroom mold,bathroom mold,Guide,Build 14,bathroom mold,1600,27,
 220,Mold Remediation,Micro-service,Mold by area,Crawl space mold,crawl space mold,Service page,Build 9,crawl space mold,8100,1,
-221,HVAC Water Damage & Related Services,Service,,,hvac water damage,Service page,Build 8,hvac / ac drain line leak water damage,320,9,
+221,HVAC Water Damage & Related Services,Service,,,hvac water damage,Service page,Built 8.1,hvac / ac drain line leak water damage,320,9,/services/hvac-water-damage/
 222,HVAC Water Damage & Related Services,Sub-service,AC condensate leaks,,ac leaking water,Service page,Build 8,ac leaking water,3600,35,
 223,HVAC Water Damage & Related Services,Micro-service,AC condensate leaks,Clogged condensate drain,ac condensate drain line clogged,Guide,Build 17,ac condensate drain line clogged,110,8,
 224,HVAC Water Damage & Related Services,Micro-service,AC condensate leaks,Drain line flushing,how to clean ac drain line,Guide,Build 14,how to clean ac drain line,1600,16,
