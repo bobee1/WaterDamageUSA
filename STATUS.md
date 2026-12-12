@@ -1,9 +1,9 @@
-# DryFlare — Build Status
+# DryRestorians — Build Status
 
-Nationwide water damage restoration site. Brand **DryFlare**, domain **dryflare.com** (available on 2026-11-18, not yet purchased).
+Nationwide water damage restoration site. Brand **DryRestorians**, domain **dryrestorians.us** (live since 2026-12-11). Earlier names: DryBeacon, DryFlare.
 Plan: "Nationwide Water Damage Local Services Site — Build Plan" (Claude doc). Rules: "Local Service Site SEO Criteria & AI Prompt" and "Blog Post Criteria & SEO Writing Prompt".
 
-Last updated: 2026-11-19
+Last updated: 2026-12-11
 
 ## Previous
 - Build 5 — Guides hub, 10 guides (1,230–1,642 words, FK 5.0–7.2), 55-term glossary with auto-links, branded featured images, helpful guides on service pages.
@@ -16,7 +16,16 @@ Last updated: 2026-11-19
 - Plan approved: one national brand, state → metro → city structure, all 50 states + DC, one toll-free number, Cloudflare free plan.
 - Owner decisions: brand DryFlare; own-business call routing; 24/7; 10+ years in business; legal owner Anjam Javed; toll-free 1-800-555-0199; email added after the domain is bought.
 
-## Current — Full-site audit and fixes (done)
+## Current — Rename to DryRestorians and go live (done)
+- Live at **https://dryrestorians.us** (owner connected the domain to the Cloudflare Pages project). Brand is now **DryRestorians** (was DryFlare).
+- Changed everywhere: page text, titles, meta descriptions, schema, canonical URLs, sitemap, robots.txt, logo and wordmark (Inter Display ExtraBold outlines, `scripts/make_logo.py`), favicon and app icons, default social image, all 15 guide images, manifest, lead email template. Brand files renamed `img/brand/dryrestorians-*.svg`.
+- Search: every page except the 404 sends `index,follow`; robots.txt allows all and points to the dryrestorians.us sitemap. Only the `*.pages.dev` copy keeps `X-Robots-Tag: noindex`, so Google indexes one copy (dryrestorians.us), not two.
+- The longer name pushed 7 titles/descriptions over limits; all shortened. Header logo widened to 240×40; fits at 360 px next to the Menu button.
+- Checks: audit 0 issues (239 pages); uniqueness pass; no "DryFlare" left in the built site.
+- On hold (owner): real phone number (placeholder 1-800-555-0199 stays for now), business email + Resend key, Search Console + GA4.
+- Research for the next phase: Semrush keyword tree (353 nodes) and Census list of 8,521 places with 5,000+ people. Coverage plan proposed (register #89).
+
+## Previous — Full-site audit and fixes (done)
 - Scope: all 239 pages checked for SEO, topical authority, bugs, speed and responsiveness. New whole-site checker `scripts/siteaudit.py` (broken links/images, titles, descriptions, canonicals, H1s, heading order, duplicate IDs, JSON-LD, orphans, sitemap, redirects, page weight).
 - Bug fixed — hidden photo repeats: 7 city pages used pictures that were pixel-for-pixel copies of photos on the home, about and service pages (older image set, different file names), and 2 state pages (NC, MD) used color and black-and-white copies of the same shot. All 9 swapped; the audit now compares image content (perceptual hash), not just file names.
 - Accessibility fixed: footer call button had white text on orange (2.6:1 contrast); now dark text. Lighthouse mobile is 100/100/100/100 (performance, accessibility, best practices, SEO) on home, city and guide pages; LCP 1.1–1.7 s, CLS 0.
@@ -82,17 +91,19 @@ Last updated: 2026-11-19
 ## Coming
 | Build | Scope | Needs from owner |
 | --- | --- | --- |
-| Launch | Buy domain, Cloudflare Pages project, env vars, real toll-free number, email, Search Console + analytics | Domain, number, email, Resend key |
+| Launch leftovers | Real toll-free number, email + Resend key, Search Console + GA4 | Number, email, Resend key, GSC/GA4 access |
+| Build 8+ | Coverage plan: missing services, sub-services, city tiers, full ZIP/neighborhood coverage | Plan approval |
 
 ## Deployment
-- Host: Cloudflare Pages, project `dryflare`, Git-connected to `bobee1/WaterDamageUSA` (branch `main`). Live at https://dryflare.pages.dev/ (new project created 2026-11-19 after the rename; the old drybeacon project can be deleted); pushes to `main` redeploy automatically (confirmed).
+- Live domain: https://dryrestorians.us (since 2026-12-11).
+- Host: Cloudflare Pages, project `dryflare` (name kept; it isn't public), Git-connected to `bobee1/WaterDamageUSA` (branch `main`). Live at https://dryflare.pages.dev/ (new project created 2026-11-19 after the rename; the old drybeacon project can be deleted); pushes to `main` redeploy automatically (confirmed).
 - Settings: framework preset None, no build command, build output directory `public`, root directory blank. `functions/` is picked up automatically for the contact form.
 - Live checks (2026-11-19): all 133 sitemap URLs return 200; 404 page returns 404 with noindex; security headers (CSP, HSTS, X-Frame-Options) present; images served as WebP with a 1-year cache; `/services` redirects to `/services/`; contact form endpoint answers (validation works; email sending waits for Resend keys).
-- Staging address `dryflare.pages.dev` sends `X-Robots-Tag: noindex` (set in `_headers`) so it stays out of search until dryflare.com is connected.
+- The `dryflare.pages.dev` copy sends `X-Robots-Tag: noindex` (set in `_headers`) so only dryrestorians.us is indexed.
 
 ## Open items
-- **Phone number:** 1-800-555-0199 is in the 555-01xx range reserved for fiction and cannot receive calls. Replace `phone_display` / `phone_e164` in `src/site.json` before launch.
-- **Email:** add to `src/site.json` once the domain is bought.
+- **Phone number:** 1-800-555-0199 is in the 555-01xx range reserved for fiction and cannot receive calls. Replace `phone_display` / `phone_e164` in `src/site.json` (owner will supply).
+- **Email:** add to `src/site.json` once the owner sets up a dryrestorians.us mailbox.
 - **Resend env vars** for the contact form: `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`.
 
 ## How to build

@@ -1,4 +1,4 @@
-# DryBeacon — Record Register
+# DryRestorians — Record Register (formerly DryBeacon, then DryFlare)
 
 A dated log of every step. Newest entries at the bottom of each build. Status: Done / In progress / Planned.
 
@@ -88,7 +88,11 @@ A dated log of every step. Newest entries at the bottom of each build. Status: D
 | 82 | 2026-11-19 | Audit | Footer call button contrast fixed; Lighthouse mobile 100 on all four categories (home, city, guide) | Done | |
 | 83 | 2026-11-19 | Audit | Topical links: every city and state page links 2–3 matched guides; guides link to service pages; sidebar guides updated | Done | |
 | 84 | 2026-11-19 | Guides | 5 new guides: frozen pipes, basement floods, mold after water damage, condo insurance, signs of water damage in walls | Done | 15 guides total |
-| 85 | — | Launch | Buy dryflare.com, connect domain, real toll-free number, email + Resend key, remove noindex, Search Console + analytics | Planned | Needs owner |
+| 85 | 2026-12-11 | Launch | Site live on owner's domain dryrestorians.us; brand renamed DryFlare → DryRestorians everywhere (text, titles, schema, canonicals, sitemap, robots, logos, icons, social and guide images); search engines may now index the live domain | Done | Only *.pages.dev keeps `X-Robots-Tag: noindex` (duplicate-copy guard) |
+| 86 | 2026-12-11 | Research | Semrush keyword tree: 21 services → 93 sub-services → 239 micro-services (353 nodes, 64 HVAC), US volume/KD/CPC from Keyword Magic + Keyword Overview bulk | Done | Workbook `Water-Damage-Services-Semrush-Keyword-Tree.xlsx` (delivered to owner) |
+| 87 | 2026-12-11 | Research | Census place list: 8,521 places with 5,000+ people (4,935 incorporated, 1,587 towns/townships, 1,999 CDPs) compared across 2020 Census, estimates base, V2024, V2025 and ACS 2020–2024 | Done | Claude Sheet "US cities 5,000+ population comparison" |
+| 88 | — | Launch | Real toll-free number; business email + Resend key; Google Search Console + GA4 | Waiting | Owner: phone and email on hold; GSC/GA4 soon |
+| 89 | — | Plan | Coverage plan for keyword tree + Census places (services, sub-services, city tiers, ZIP/neighborhood coverage) | Proposed | Awaiting owner approval |
 
 ## Image register
 | File | Source | Used on |

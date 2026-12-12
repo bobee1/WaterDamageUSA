@@ -11,7 +11,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 
 ROOT = Path(__file__).resolve().parent.parent / "public"
-SITE = "https://dryflare.com"
+SITE = "https://dryrestorians.us"
 
 class P(HTMLParser):
     def __init__(s):
@@ -92,7 +92,7 @@ for url,p in pages.items():
         except Exception as e: E["bad JSON-LD"].append(f"{url}: {e}")
     for href in p.links:
         if href.startswith(("mailto:","tel:","#","http")):
-            if href.startswith("http") and "dryflare.com" in href: W["absolute internal link"].append(f"{url} {href}")
+            if href.startswith("http") and "dryrestorians.us" in href: W["absolute internal link"].append(f"{url} {href}")
             continue
         if not href.startswith("/"): W["relative link"].append(f"{url} {href}"); continue
         if not exists(href): E["broken link"].append(f"{url} -> {href}")
