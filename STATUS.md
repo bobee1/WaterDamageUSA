@@ -22,7 +22,7 @@ Last updated: 2026-12-11
 - Caching: images re-made for the rename (default social image, app icons, 15 guide images) kept their file names under a 1-year immutable cache, so their URLs now carry `?v=2`. Audit ignores the version tag when checking files.
 - Live checks on dryrestorians.us: all 238 sitemap URLs return 200; `/services` and `/index.html` redirect; 404 returns 404; HTTPS, HSTS, CSP and cache headers present; dryrestorians.pages.dev sends noindex with canonical to dryrestorians.us.
 - Speed and devices: Lighthouse mobile 99–100 and desktop 100 in all four categories on home, service, guide, state and city pages (mobile LCP 1.1–1.8 s, CLS 0); no horizontal overflow on any page at 360/768/1024/1440; no JavaScript errors.
-- Open (owner, Cloudflare dashboard): www.dryrestorians.us serves a full copy of the site instead of a 301 to dryrestorians.us. Canonicals point to the main domain, but a redirect rule is the proper fix.
+- www.dryrestorians.us now 301-redirects to dryrestorians.us with the path kept (owner added a Cloudflare redirect rule; verified 2026-12-11).
 
 ## Previous — Rename to DryRestorians and go live (done)
 - Live at **https://dryrestorians.us** (owner connected the domain to the Cloudflare Pages project). Brand is now **DryRestorians** (was DryFlare).
