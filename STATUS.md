@@ -24,7 +24,7 @@ Last updated: 2026-12-11
 - Checks: audit 0 issues (239 pages); uniqueness pass; no "DryFlare" left in the built site.
 - On hold (owner): real phone number (placeholder 1-800-555-0199 stays for now), business email + Resend key, Search Console + GA4.
 - Research for the next phase: Semrush keyword tree (353 nodes) and Census list of 8,521 places with 5,000+ people.
-- Coverage plan (register #89–91): every keyword-tree node gets its own page (~343 new); any search counts as demand, even a Semrush 0; near-duplicates are separated by content clusters, each page owning one distinct primary keyword. Next: Build 8.
+- Coverage plan (register #89–91): every keyword-tree node gets its own page (~343 new); any search counts as demand, even a Semrush 0; near-duplicates are separated by content clusters, each page owning one distinct primary keyword. Scope (register #92): water damage only; HVAC only where water damage is involved (16 service pages + ~8 prevention guides; no HVAC repair pages). Next: Build 8.
 
 ## Previous — Full-site audit and fixes (done)
 - Scope: all 239 pages checked for SEO, topical authority, bugs, speed and responsiveness. New whole-site checker `scripts/siteaudit.py` (broken links/images, titles, descriptions, canonicals, H1s, heading order, duplicate IDs, JSON-LD, orphans, sitemap, redirects, page weight).
