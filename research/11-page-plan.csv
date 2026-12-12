@@ -1,0 +1,354 @@
+#,Service,Level,Sub-service,Micro-service,Primary keyword,Decision,Build,Best Semrush keyword,US volume/mo,KD %,Note / existing URL
+1,Emergency Water Damage Response,Service,,,emergency water damage service,Service page,Build 8,emergency water damage services,880,31,
+2,Emergency Water Damage Response,Sub-service,24/7 emergency dispatch,,24 hour water damage service,Service page,Build 11,24 hour emergency water damage restoration services,70,0,
+3,Emergency Water Damage Response,Micro-service,24/7 emergency dispatch,Call intake & triage,water damage emergency number,Guide,Build 18,water damage emergency assistance number,0,,
+4,Emergency Water Damage Response,Micro-service,24/7 emergency dispatch,After-hours dispatch,after hours water damage service,Service page,Build 12,after hours answering service for water damage restoration,20,,
+5,Emergency Water Damage Response,Micro-service,24/7 emergency dispatch,Weekend & holiday response,weekend emergency plumber,No page (out of scope),,24/7 emergency plumbing services weekend,40,13,emergency plumbing; mention in parent page from the water damage side
+6,Emergency Water Damage Response,Micro-service,24/7 emergency dispatch,Rapid arrival,water damage company near me,Existing,Built,water damage company near me,27100,15,/ (home) + /locations/
+7,Emergency Water Damage Response,Micro-service,24/7 emergency dispatch,Multi-site coordination,commercial emergency water damage response,Service page,Build 12,,0,,
+8,Emergency Water Damage Response,Sub-service,Source control,,how to stop a water leak,Guide,Build 16,how to stop a leaking pipe with water in it,170,27,
+9,Emergency Water Damage Response,Micro-service,Source control,Main water shutoff,how to shut off main water valve,Guide,Build 15,how to shut off main water valve,480,33,
+10,Emergency Water Damage Response,Micro-service,Source control,Fixture & appliance shutoff,water shut off valve under sink,Guide,Build 15,water shut off valve under sink,480,23,
+11,Emergency Water Damage Response,Micro-service,Source control,Temporary pipe capping,how to cap a leaking pipe,Guide,Build 18,how to cap a leaking water pipe,20,,
+12,Emergency Water Damage Response,Micro-service,Source control,Roof/window leak stop,emergency roof leak repair,No page (out of scope),,emergency roof leak repair,2900,2,roof repair (roofer); mention in parent page from the water damage side
+13,Emergency Water Damage Response,Micro-service,Source control,Sprinkler system shutdown,how to shut off fire sprinkler system,Guide,Build 18,how to shut off fire sprinkler system,20,,
+14,Emergency Water Damage Response,Sub-service,Safety stabilization,,water damage safety,Guide,Build 18,,0,,
+15,Emergency Water Damage Response,Micro-service,Safety stabilization,Electrical hazard check,electrical water damage,Guide,Build 18,electrical water damage,20,,
+16,Emergency Water Damage Response,Micro-service,Safety stabilization,Power isolation to wet areas,water in electrical outlet,Guide,Build 15,water in electrical outlet,320,19,
+17,Emergency Water Damage Response,Micro-service,Safety stabilization,Gas leak check,gas leak after flood,Guide,Build 18,,0,,
+18,Emergency Water Damage Response,Micro-service,Safety stabilization,Ceiling collapse prevention,ceiling collapse water damage,Guide,Build 17,ceiling collapse water damage,30,,
+19,Emergency Water Damage Response,Sub-service,Emergency board-up & tarping,,emergency board up services,Service page,Build 9,emergency board up services,1600,13,
+20,Emergency Water Damage Response,Micro-service,Emergency board-up & tarping,Roof tarping,emergency roof tarping,Service page,Build 10,emergency roof tarping,1300,15,
+21,Emergency Water Damage Response,Micro-service,Emergency board-up & tarping,Window & door board-up,window board up service,Service page,Build 10,board up windows service,170,8,
+22,Emergency Water Damage Response,Micro-service,Emergency board-up & tarping,Temporary fencing,temporary fencing rental,No page (out of scope),,temporary fencing rental,1900,19,fencing rental; mention in parent page from the water damage side
+23,Water Extraction & Removal,Service,,,water extraction,Existing,Built,water extraction,12100,17,/services/water-extraction/
+24,Water Extraction & Removal,Sub-service,Standing water removal,,standing water removal,Service page,Build 12,standing water removal,30,30,
+25,Water Extraction & Removal,Micro-service,Standing water removal,Submersible pumping,submersible pump for flooded basement,Guide,Build 16,submersible pump for flooded basement,210,18,
+26,Water Extraction & Removal,Micro-service,Standing water removal,Truck-mounted extraction,truck mounted water extraction,Service page,Build 12,truck mounted hot water extraction,20,,
+27,Water Extraction & Removal,Micro-service,Standing water removal,Portable extraction,portable water extractor,Guide,Build 16,portable water extractor,170,0,
+28,Water Extraction & Removal,Micro-service,Standing water removal,Wet vac removal,wet vac flooded basement,Guide,Build 16,wet vac for flooded basement,110,25,
+29,Water Extraction & Removal,Sub-service,Carpet & pad extraction,,water extraction carpet,Service page,Build 11,water extraction carpet,70,22,
+30,Water Extraction & Removal,Micro-service,Carpet & pad extraction,Carpet pad removal,wet carpet pad replacement,Service page,Build 12,how to replace wet carpet padding,20,,
+31,Water Extraction & Removal,Micro-service,Carpet & pad extraction,Carpet drying,how to dry wet carpet,Guide,Build 14,how to dry wet carpet,880,17,
+32,Water Extraction & Removal,Micro-service,Carpet & pad extraction,Carpet re-stretching,carpet restretching,No page (out of scope),,carpet restretching near me,1300,17,carpet installer work; mention in parent page from the water damage side
+33,Water Extraction & Removal,Sub-service,Hard floor extraction,,water on hardwood floor,Service page,Build 10,fix water damage on hardwood floors,320,35,
+34,Water Extraction & Removal,Micro-service,Hard floor extraction,Tile & grout,water under tile floor,Guide,Build 17,water under tile floor,40,15,
+35,Water Extraction & Removal,Micro-service,Hard floor extraction,Laminate & vinyl,water under laminate flooring,Guide,Build 16,water under laminate flooring,110,3,
+36,Water Extraction & Removal,Micro-service,Hard floor extraction,Concrete slab,water on concrete floor,Guide,Build 18,water on concrete floor,20,,
+37,Water Extraction & Removal,Sub-service,Specialty extraction,,crawl space water removal,Service page,Build 10,crawl space water removal,390,11,
+38,Water Extraction & Removal,Micro-service,Specialty extraction,Crawl space pump-out,water in crawl space,Guide,Build 13,water in crawl space,8100,10,
+39,Water Extraction & Removal,Micro-service,Specialty extraction,Elevator pit pump-out,elevator pit water,Service page,Build 11,water in elevator pit,40,,
+40,Water Extraction & Removal,Micro-service,Specialty extraction,Wall cavity water removal,water in walls,Guide,Build 16,water in walls,140,25,
+41,Water Mitigation & Structural Drying,Service,,,water mitigation,Existing,Built,water mitigation,27100,25,/services/water-mitigation/
+42,Water Mitigation & Structural Drying,Sub-service,Moisture mapping,,moisture mapping,Service page,Build 9,moisture mapping services,1900,4,
+43,Water Mitigation & Structural Drying,Micro-service,Moisture mapping,Moisture meter readings,moisture meter for walls,Guide,Build 14,moisture meter for walls,1000,46,
+44,Water Mitigation & Structural Drying,Micro-service,Moisture mapping,Thermal imaging scans,thermal imaging water leak detection,Service page,Build 10,thermal imaging camera to detect water leaks,170,16,
+45,Water Mitigation & Structural Drying,Micro-service,Moisture mapping,Drying logs & reports,water damage drying log,Guide,Build 17,water damage drying log template,70,5,
+46,Water Mitigation & Structural Drying,Sub-service,Controlled demolition (tear-out),,water damage demolition,Service page,Build 12,water damage demolition,20,,
+47,Water Mitigation & Structural Drying,Micro-service,Controlled demolition (tear-out),Flood cuts,flood cut drywall,Guide,Build 16,flood cut drywall,140,0,
+48,Water Mitigation & Structural Drying,Micro-service,Controlled demolition (tear-out),Baseboard removal,remove baseboards water damage,Guide,Build 18,how to remove water damaged baseboards,20,,
+49,Water Mitigation & Structural Drying,Micro-service,Controlled demolition (tear-out),Wet insulation removal,wet insulation removal,Service page,Build 12,wet insulation removal,20,,
+50,Water Mitigation & Structural Drying,Micro-service,Controlled demolition (tear-out),Toe-kick & cabinet base removal,water damage under kitchen cabinets,Guide,Build 18,water damage under kitchen cabinets,20,,
+51,Water Mitigation & Structural Drying,Sub-service,Air movement,,air movers for water damage,Guide,Build 17,air movers for water damage,90,1,
+52,Water Mitigation & Structural Drying,Micro-service,Air movement,Axial air movers,axial air mover,Guide,Build 15,axial air mover,320,6,
+53,Water Mitigation & Structural Drying,Micro-service,Air movement,Centrifugal air movers,centrifugal air mover,Guide,Build 15,centrifugal air mover,260,2,
+54,Water Mitigation & Structural Drying,Sub-service,Dehumidification,,dehumidifier for water damage,Existing,Built,dehumidifier for water damage,1300,4,/blog/dehumidifier-for-water-damage/
+55,Water Mitigation & Structural Drying,Micro-service,Dehumidification,LGR dehumidifiers,lgr dehumidifier,Guide,Build 15,lgr dehumidifier,480,15,
+56,Water Mitigation & Structural Drying,Micro-service,Dehumidification,Desiccant dehumidifiers,desiccant dehumidifier,Guide,Build 13,desiccant dehumidifier,2900,20,
+57,Water Mitigation & Structural Drying,Micro-service,Dehumidification,Dehumidifier rental,dehumidifier rental,No page (out of scope),,dehumidifier rental,3600,19,equipment rental; mention in parent page from the water damage side
+58,Water Mitigation & Structural Drying,Sub-service,Specialty drying,,structural drying,Service page,Build 10,structural drying,880,11,
+59,Water Mitigation & Structural Drying,Micro-service,Specialty drying,Wall cavity injection drying,injectidry,Guide,Build 15,injectidry,320,26,
+60,Water Mitigation & Structural Drying,Micro-service,Specialty drying,Hardwood floor drying mats,hardwood floor drying system,Service page,Build 12,hardwood floor drying system,20,,
+61,Water Mitigation & Structural Drying,Micro-service,Specialty drying,Concrete & slab drying,how to dry concrete after flood,Guide,Build 18,how to dry concrete after flood,0,,
+62,Water Mitigation & Structural Drying,Micro-service,Specialty drying,Plaster & lath drying,water damaged plaster walls,Guide,Build 17,water damage plaster wall,90,8,
+63,Water Mitigation & Structural Drying,Micro-service,Specialty drying,Attic & ceiling cavity drying,how to dry ceiling after leak,Guide,Build 17,how to dry ceiling after leak,30,23,
+64,Water Mitigation & Structural Drying,Sub-service,Antimicrobial treatment,,antimicrobial spray for water damage,Service page,Build 11,antimicrobial spray for water damage,50,22,
+65,Water Mitigation & Structural Drying,Micro-service,Antimicrobial treatment,Framing & subfloor treatment,mold prevention spray for wood,Guide,Build 16,mold prevention spray for wood,140,29,
+66,"Inspection, Assessment & Leak Detection",Service,,,water leak detection,Service page,Build 8,water leak detection,14800,61,
+67,"Inspection, Assessment & Leak Detection",Sub-service,Water damage inspection,,water damage inspection,Service page,Build 9,water damage inspection,1600,19,
+68,"Inspection, Assessment & Leak Detection",Micro-service,Water damage inspection,Water category rating,category 2 water damage,Guide,Build 16,category 2 water damage,170,0,
+69,"Inspection, Assessment & Leak Detection",Micro-service,Water damage inspection,Water class rating,class 3 water damage,Guide,Build 17,class 3 water damage,110,1,
+70,"Inspection, Assessment & Leak Detection",Sub-service,Leak detection,,leak detection service,Service page,Build 9,leak detection services,8100,25,
+71,"Inspection, Assessment & Leak Detection",Micro-service,Leak detection,Acoustic leak detection,acoustic leak detection,Guide,Build 14,acoustic leak detection,880,18,
+72,"Inspection, Assessment & Leak Detection",Micro-service,Leak detection,Pressure testing,plumbing pressure test,Guide,Build 15,plumbing pressure test,390,12,
+73,"Inspection, Assessment & Leak Detection",Micro-service,Leak detection,Tracer gas testing,tracer gas leak detection,Guide,Build 17,tracer gas leak detection,90,9,
+74,"Inspection, Assessment & Leak Detection",Micro-service,Leak detection,Dye testing,toilet dye test,Guide,Build 15,toilet dye test,480,24,
+75,"Inspection, Assessment & Leak Detection",Sub-service,Slab leak detection,,slab leak detection,Service page,Build 9,slab leak detection,8100,8,
+76,"Inspection, Assessment & Leak Detection",Micro-service,Slab leak detection,Slab leak repair,slab leak repair,No page (out of scope),,slab leak repair,18100,22,plumbing repair; mention in parent page from the water damage side
+77,"Inspection, Assessment & Leak Detection",Micro-service,Slab leak detection,Hot water slab leak,hot water slab leak,Guide,Build 16,hot water slab leak repair cost,170,22,
+78,"Inspection, Assessment & Leak Detection",Sub-service,Hidden leak detection,,how to find a hidden water leak,Service page,Build 12,how to find a hidden water leak,30,,
+79,"Inspection, Assessment & Leak Detection",Micro-service,Hidden leak detection,In-wall leaks,water leak in wall,Guide,Build 16,water leak in wall,170,15,
+80,"Inspection, Assessment & Leak Detection",Micro-service,Hidden leak detection,Under-floor leaks,water leak under floor,Guide,Build 16,water leak under concrete floor,140,16,
+81,"Inspection, Assessment & Leak Detection",Micro-service,Hidden leak detection,Shower & tub leaks,shower leak detection,Guide,Build 17,shower leak detection,30,24,
+82,"Inspection, Assessment & Leak Detection",Sub-service,Roof & envelope leak detection,,roof leak detection,Guide,Build 14,roof leak detection,1900,18,
+83,"Inspection, Assessment & Leak Detection",Micro-service,Roof & envelope leak detection,Window leak detection,window leaking water inside,Guide,Build 18,,0,,
+84,"Inspection, Assessment & Leak Detection",Micro-service,Roof & envelope leak detection,Stucco moisture testing,stucco moisture testing,Service page,Build 11,stucco moisture testing,40,8,
+85,"Inspection, Assessment & Leak Detection",Sub-service,Camera inspection,,sewer camera inspection,No page (out of scope),,sewer camera inspection,14800,48,plumbing/sewer; mention in parent page from the water damage side
+86,"Inspection, Assessment & Leak Detection",Micro-service,Camera inspection,Drain line scoping,drain camera inspection,No page (out of scope),,drain camera inspection,5400,14,plumbing/sewer; mention in parent page from the water damage side
+87,Burst & Frozen Pipe Water Damage,Service,,,burst pipe water damage,Existing,Built,burst pipe water damage,320,23,/services/burst-pipe-water-damage/
+88,Burst & Frozen Pipe Water Damage,Sub-service,Frozen pipe service,,frozen pipes,Existing,Built,frozen pipes,5400,36,/blog/how-to-prevent-frozen-pipes/
+89,Burst & Frozen Pipe Water Damage,Micro-service,Frozen pipe service,Pipe thawing,how to thaw frozen pipes,Guide,Build 13,how to thaw frozen pipes,2400,25,
+90,Burst & Frozen Pipe Water Damage,Micro-service,Frozen pipe service,Heat tape install,heat tape for pipes,Guide,Build 13,heat tape for pipes,9900,29,
+91,Burst & Frozen Pipe Water Damage,Micro-service,Frozen pipe service,Pipe insulation,pipe insulation,Guide,Build 13,pipe insulation,18100,47,
+92,Burst & Frozen Pipe Water Damage,Sub-service,Burst pipe cleanup,,burst pipe,Existing,Built,burst pipe,2900,34,/blog/what-to-do-when-a-pipe-bursts/
+93,Burst & Frozen Pipe Water Damage,Micro-service,Burst pipe cleanup,Burst pipe repair,burst pipe repair,No page (out of scope),,burst pipe repair,5400,24,plumbing repair; mention in parent page from the water damage side
+94,Burst & Frozen Pipe Water Damage,Micro-service,Burst pipe cleanup,Burst pipe in wall,burst pipe in wall,Service page,Build 11,water pipe burst in wall,170,32,
+95,Burst & Frozen Pipe Water Damage,Sub-service,Pipe failure types,,pipe leak repair,No page (out of scope),,pipe leak repair,6600,52,plumbing repair; mention in parent page from the water damage side
+96,Burst & Frozen Pipe Water Damage,Micro-service,Pipe failure types,Copper pinhole leaks,pinhole leak copper pipe,Guide,Build 15,pinhole leak in copper pipe,480,11,
+97,Burst & Frozen Pipe Water Damage,Micro-service,Pipe failure types,Polybutylene failure,polybutylene pipe,Guide,Build 13,polybutylene pipe,5400,28,
+98,Burst & Frozen Pipe Water Damage,Micro-service,Pipe failure types,PEX fitting failure,pex leak,Guide,Build 17,how to fix a pex pipe leak,90,16,
+99,Burst & Frozen Pipe Water Damage,Micro-service,Pipe failure types,Cast-iron drain failure,cast iron drain pipe replacement,No page (out of scope),,cast iron drain pipe replacement,140,21,plumbing repair; mention in parent page from the water damage side
+100,Burst & Frozen Pipe Water Damage,Sub-service,Line types,,water line repair,No page (out of scope),,water line repair,8100,34,plumbing repair; mention in parent page from the water damage side
+101,Burst & Frozen Pipe Water Damage,Micro-service,Line types,Main service line,main water line repair,No page (out of scope),,main water line repair,1000,10,plumbing repair; mention in parent page from the water damage side
+102,Burst & Frozen Pipe Water Damage,Micro-service,Line types,Outdoor hose bib,frozen outdoor faucet,Guide,Build 16,frozen outdoor faucet,210,24,
+103,Burst & Frozen Pipe Water Damage,Micro-service,Line types,Sprinkler line break,sprinkler line repair,No page (out of scope),,sprinkler line repair,880,25,irrigation repair; mention in parent page from the water damage side
+104,Appliance & Fixture Leak Damage,Service,,,appliance leak water damage,Service page,Build 8,appliance leak water damage cleanup,50,0,
+105,Appliance & Fixture Leak Damage,Sub-service,Water heater,,water heater leaking,Service page,Build 9,water heater leaking,12100,32,
+106,Appliance & Fixture Leak Damage,Micro-service,Water heater,Tank leak from bottom,water heater leaking from bottom,Existing,Built,water heater leaking from bottom,4400,49,/blog/water-heater-leaking-from-bottom/
+107,Appliance & Fixture Leak Damage,Micro-service,Water heater,Relief valve discharge,water heater relief valve leaking,Guide,Build 14,water heater pressure relief valve leaking,1600,20,
+108,Appliance & Fixture Leak Damage,Micro-service,Water heater,Tankless unit leaks,tankless water heater leaking,Guide,Build 16,tankless water heater leaking,260,8,
+109,Appliance & Fixture Leak Damage,Micro-service,Water heater,Drain pan overflow,water heater drain pan,Guide,Build 13,water heater drain pan,4400,10,
+110,Appliance & Fixture Leak Damage,Sub-service,Laundry,,washing machine leaking,Service page,Build 9,washing machine leaking from bottom,2400,29,
+111,Appliance & Fixture Leak Damage,Micro-service,Laundry,Washer hose burst,washing machine hose burst,Guide,Build 17,washing machine hose burst,90,8,
+112,Appliance & Fixture Leak Damage,Micro-service,Laundry,Washer drain overflow,washing machine drain overflow,Guide,Build 14,overflowing washing machine drain pipe,720,30,
+113,Appliance & Fixture Leak Damage,Sub-service,Kitchen,,dishwasher leaking,Service page,Build 9,dishwasher leaking from bottom,2400,29,
+114,Appliance & Fixture Leak Damage,Micro-service,Kitchen,Refrigerator & ice maker leaks,refrigerator leaking water,Guide,Build 13,refrigerator leaking water,2400,24,
+115,Appliance & Fixture Leak Damage,Micro-service,Kitchen,Sink & garbage disposal leaks,garbage disposal leaking,Guide,Build 13,garbage disposal is leaking at the bottom,5400,17,
+116,Appliance & Fixture Leak Damage,Sub-service,Bathroom,,toilet overflow water damage,Service page,Build 12,toilet overflow water damage,10,,
+117,Appliance & Fixture Leak Damage,Micro-service,Bathroom,Toilet supply line leak,toilet supply line leaking,Guide,Build 14,toilet water supply line leak,590,7,
+118,Appliance & Fixture Leak Damage,Micro-service,Bathroom,Wax ring failure,toilet leaking at base,Guide,Build 13,toilet leaking at base,3600,8,
+119,Appliance & Fixture Leak Damage,Micro-service,Bathroom,Shower pan leak,shower pan leak,Guide,Build 15,shower pan leak water damage,320,15,
+120,Appliance & Fixture Leak Damage,Micro-service,Bathroom,Tub overflow,bathtub overflow,Guide,Build 14,bathtub overflow,1000,24,
+121,Appliance & Fixture Leak Damage,Sub-service,Other fixtures,,water softener leaking,Guide,Build 15,water softener leaking,480,14,
+122,Appliance & Fixture Leak Damage,Micro-service,Other fixtures,Reverse-osmosis leak,reverse osmosis leaking,Guide,Build 17,reverse osmosis faucet leaking,110,17,
+123,Appliance & Fixture Leak Damage,Micro-service,Other fixtures,Aquarium spill,fish tank leak water damage,Guide,Build 18,,0,,
+124,"Ceiling, Wall & Floor Water Damage",Service,,,ceiling water damage,Existing,Built,,0,,/services/ceiling-water-damage/
+125,"Ceiling, Wall & Floor Water Damage",Sub-service,Ceilings,,water stain on ceiling,Existing,Built,water stain on ceiling,2400,13,/blog/water-stain-on-ceiling/
+126,"Ceiling, Wall & Floor Water Damage",Micro-service,Ceilings,Sagging ceiling removal,sagging ceiling water damage,Service page,Build 12,sagging ceiling water damage,20,,
+127,"Ceiling, Wall & Floor Water Damage",Micro-service,Ceilings,Ceiling repair,water damaged ceiling repair,Service page,Build 9,ceiling water damage repair,1900,27,
+128,"Ceiling, Wall & Floor Water Damage",Micro-service,Ceilings,Drop ceiling tiles,water stained ceiling tiles,Guide,Build 17,water stain removal ceiling tiles,50,,
+129,"Ceiling, Wall & Floor Water Damage",Sub-service,Walls,,water damage in walls,Existing,Built,signs of water damage in walls,390,21,/blog/signs-of-water-damage-in-walls/
+130,"Ceiling, Wall & Floor Water Damage",Micro-service,Walls,Drywall repair,water damaged drywall repair,Service page,Build 10,drywall water damage repair,480,30,
+131,"Ceiling, Wall & Floor Water Damage",Micro-service,Walls,Plaster repair,plaster wall repair,Service page,Build 9,plaster wall repair,1900,37,
+132,"Ceiling, Wall & Floor Water Damage",Micro-service,Walls,Wallpaper removal,water damaged wallpaper,Guide,Build 17,water damaged wallpaper,70,0,
+133,"Ceiling, Wall & Floor Water Damage",Sub-service,Floors,,water damaged floor,Service page,Build 10,water damaged hardwood floor repair near me,720,13,
+134,"Ceiling, Wall & Floor Water Damage",Micro-service,Floors,Hardwood cupping & buckling,hardwood floor cupping,Guide,Build 15,hardwood floor cupping,480,13,
+135,"Ceiling, Wall & Floor Water Damage",Micro-service,Floors,Laminate swelling,water damaged laminate flooring,Guide,Build 15,laminate floor damage water,480,18,
+136,"Ceiling, Wall & Floor Water Damage",Micro-service,Floors,Subfloor replacement,water damaged subfloor,Service page,Build 11,water damaged subfloor,170,15,
+137,"Ceiling, Wall & Floor Water Damage",Micro-service,Floors,Joist drying & repair,rotted floor joist repair,Service page,Build 12,how to repair rotted floor joist,30,11,
+138,"Ceiling, Wall & Floor Water Damage",Sub-service,Cabinets & millwork,,water damaged cabinets,Service page,Build 11,water damaged kitchen cabinets,170,18,
+139,"Ceiling, Wall & Floor Water Damage",Micro-service,Cabinets & millwork,Cabinet replacement,water damaged kitchen cabinet repair,Service page,Build 11,how to repair kitchen cabinets with water damage,50,18,
+140,"Ceiling, Wall & Floor Water Damage",Micro-service,Cabinets & millwork,Baseboard replacement,water damaged baseboards,Guide,Build 14,water damage on baseboards,590,16,
+141,Flood Damage Restoration,Service,,,flood damage restoration,Existing,Built,flood damage restoration,27100,9,/services/flood-damage-restoration/
+142,Flood Damage Restoration,Sub-service,Flood types,,flood damage,Service page,Build 9,flood damage,9900,44,
+143,Flood Damage Restoration,Micro-service,Flood types,Flash flood damage,flash flood damage,Guide,Build 17,flash flood damage,50,23,
+144,Flood Damage Restoration,Micro-service,Flood types,Storm surge damage,storm surge damage,Guide,Build 16,does hurricane insurance cover flood damage from storm surge,170,19,
+145,Flood Damage Restoration,Micro-service,Flood types,Groundwater intrusion,groundwater seepage basement,Guide,Build 18,groundwater seepage basement,20,,
+146,Flood Damage Restoration,Micro-service,Flood types,Tidal flooding,king tide flooding,Guide,Build 14,king tides flooding,1000,30,
+147,Flood Damage Restoration,Sub-service,Flood cleanup,,flood cleanup,Service page,Build 9,flood cleanup,4400,48,
+148,Flood Damage Restoration,Micro-service,Flood cleanup,Mud & silt removal,mud removal after flood,Service page,Build 12,,0,,
+149,Flood Damage Restoration,Micro-service,Flood cleanup,Flood debris removal,flood debris removal,Service page,Build 12,,0,,
+150,Flood Damage Restoration,Micro-service,Flood cleanup,Flood disinfection,how to disinfect after flood,Guide,Build 18,how to disinfect after flood,20,,
+151,Flood Damage Restoration,Sub-service,Flooded structures,,flooded house,Guide,Build 13,flooded house,2900,38,
+152,Flood Damage Restoration,Micro-service,Flooded structures,Flooded garage,flooded garage,Guide,Build 16,flooded garage,260,11,
+153,Flood Damage Restoration,Micro-service,Flooded structures,Flooded first floor,house flooded what to do,Guide,Build 16,house flooded what to do,140,14,
+154,Flood Damage Restoration,Sub-service,Flood claim documentation,,flood insurance claim,Guide,Build 15,flood insurance claim,390,31,
+155,Flood Damage Restoration,Micro-service,Flood claim documentation,NFIP claims,nfip claim,Guide,Build 17,nfip flood claims,70,,
+156,Basement & Crawl Space Water Damage,Service,,,basement flooding,Service page,Build 8,flooded basement,14800,33,
+157,Basement & Crawl Space Water Damage,Sub-service,Basement flooding,,flooded basement cleanup,Service page,Build 9,flooded basement cleanup,4400,28,
+158,Basement & Crawl Space Water Damage,Micro-service,Basement flooding,Sump pump failure cleanup,sump pump failure,Existing,Built,sump pump failure,880,44,/blog/sump-pump-failure/
+159,Basement & Crawl Space Water Damage,Micro-service,Basement flooding,Floor drain backup,basement floor drain backing up,Guide,Build 14,basement floor drain backing up,720,12,
+160,Basement & Crawl Space Water Damage,Micro-service,Basement flooding,Foundation seepage,water seeping through basement floor,Guide,Build 14,water seeping through basement floor cracks,880,12,
+161,Basement & Crawl Space Water Damage,Micro-service,Basement flooding,Window well flooding,window well flooding,Guide,Build 17,do window well covers prevent flooding,110,5,
+162,Basement & Crawl Space Water Damage,Micro-service,Basement flooding,Finished basement tear-out,finished basement flooded,Service page,Build 11,finished basement flooded,50,26,
+163,Basement & Crawl Space Water Damage,Sub-service,Sump pumps,,sump pump,No page (out of scope),,sump pump,90500,49,sump pump trade; mention in parent page from the water damage side
+164,Basement & Crawl Space Water Damage,Micro-service,Sump pumps,Sump pump repair,sump pump repair,No page (out of scope),,sump pump repair,22200,10,sump pump trade; mention in parent page from the water damage side
+165,Basement & Crawl Space Water Damage,Micro-service,Sump pumps,Sump pump replacement,sump pump replacement,No page (out of scope),,sump pump replacement,12100,26,sump pump trade; mention in parent page from the water damage side
+166,Basement & Crawl Space Water Damage,Micro-service,Sump pumps,Battery backup sump pump,battery backup sump pump,No page (out of scope),,sump pump battery backup,12100,25,sump pump trade; mention in parent page from the water damage side
+167,Basement & Crawl Space Water Damage,Micro-service,Sump pumps,Sump pump alarm,sump pump alarm,No page (out of scope),,sump pump alarm,1600,9,sump pump trade; mention in parent page from the water damage side
+168,Basement & Crawl Space Water Damage,Sub-service,Crawl space,,crawl space water damage,Service page,Build 10,crawl space water damage,210,27,
+169,Basement & Crawl Space Water Damage,Micro-service,Crawl space,Crawl space encapsulation,crawl space encapsulation,No page (out of scope),,crawl space encapsulation,49500,37,crawl space waterproofing trade; mention in parent page from the water damage side
+170,Basement & Crawl Space Water Damage,Micro-service,Crawl space,Crawl space vapor barrier,crawl space vapor barrier,No page (out of scope),,crawl space vapor barrier,12100,12,crawl space waterproofing trade; mention in parent page from the water damage side
+171,Basement & Crawl Space Water Damage,Micro-service,Crawl space,Crawl space dehumidifier,crawl space dehumidifier,No page (out of scope),,crawl space dehumidifier,18100,21,crawl space waterproofing trade; mention in parent page from the water damage side
+172,Basement & Crawl Space Water Damage,Micro-service,Crawl space,Crawl space wood rot repair,crawl space rot repair,Service page,Build 11,crawl space wood rot repair,110,2,
+173,Basement & Crawl Space Water Damage,Sub-service,Waterproofing,,basement waterproofing,No page (out of scope),,basement waterproofing,60500,58,waterproofing trade; mention in parent page from the water damage side
+174,Basement & Crawl Space Water Damage,Micro-service,Waterproofing,Interior French drain,interior french drain,No page (out of scope),,interior french drain,880,4,waterproofing trade; mention in parent page from the water damage side
+175,Basement & Crawl Space Water Damage,Micro-service,Waterproofing,Crack injection,foundation crack repair,No page (out of scope),,foundation crack repair,22200,22,foundation repair trade; mention in parent page from the water damage side
+176,Basement & Crawl Space Water Damage,Micro-service,Waterproofing,Exterior waterproofing,exterior basement waterproofing,No page (out of scope),,exterior basement waterproofing,2400,19,waterproofing trade; mention in parent page from the water damage side
+177,"Storm, Roof & Hurricane Water Damage",Service,,,storm damage restoration,Existing,Built,storm damage restoration,27100,8,/services/storm-damage-restoration/
+178,"Storm, Roof & Hurricane Water Damage",Sub-service,Roof leaks,,roof leak repair,Service page,Build 9,roof leak repair,22200,30,
+179,"Storm, Roof & Hurricane Water Damage",Micro-service,Roof leaks,Skylight leaks,skylight leaking,Guide,Build 15,skylight leaking,320,9,
+180,"Storm, Roof & Hurricane Water Damage",Micro-service,Roof leaks,Chimney leaks,chimney leak repair,Guide,Build 14,chimney leak repair,1600,23,
+181,"Storm, Roof & Hurricane Water Damage",Micro-service,Roof leaks,Flashing repair,roof flashing repair,No page (out of scope),,roof flashing repair,2900,16,roofing; mention in parent page from the water damage side
+182,"Storm, Roof & Hurricane Water Damage",Sub-service,Wind & hail,,hail damage roof,No page (out of scope),,hail damage roof,3600,47,roofing; mention in parent page from the water damage side
+183,"Storm, Roof & Hurricane Water Damage",Micro-service,Wind & hail,Wind damage,wind damage roof,No page (out of scope),,wind damage roof,590,44,roofing; mention in parent page from the water damage side
+184,"Storm, Roof & Hurricane Water Damage",Micro-service,Wind & hail,Fallen tree damage,tree fell on house,Guide,Build 14,tree fell on house,720,26,
+185,"Storm, Roof & Hurricane Water Damage",Sub-service,Hurricane & tropical storms,,hurricane damage restoration,Service page,Build 10,hurricane damage restoration,320,4,
+186,"Storm, Roof & Hurricane Water Damage",Micro-service,Hurricane & tropical storms,Hurricane water damage,hurricane water damage,Guide,Build 17,does hurricane insurance cover water damage,30,,
+187,"Storm, Roof & Hurricane Water Damage",Sub-service,Winter storms,,ice dam,Guide,Build 13,ice dam,6600,58,
+188,"Storm, Roof & Hurricane Water Damage",Micro-service,Winter storms,Ice dam removal,ice dam removal,No page (out of scope),,ice dam removal,3600,23,roofing/snow removal; mention in parent page from the water damage side
+189,"Storm, Roof & Hurricane Water Damage",Micro-service,Winter storms,Ice dam leaks,ice dam leak,Service page,Build 10,ice dam leak,210,33,
+190,"Storm, Roof & Hurricane Water Damage",Sub-service,Tornado damage,,tornado damage repair,Service page,Build 11,tornado damage repair,70,17,
+191,"Storm, Roof & Hurricane Water Damage",Micro-service,Tornado damage,Storm debris removal,storm debris removal,No page (out of scope),,storm debris removal,480,23,debris hauling; mention in parent page from the water damage side
+192,Sewage & Category 3 Cleanup,Service,,,sewage cleanup,Existing,Built,sewage cleanup,6600,32,/services/sewage-cleanup/
+193,Sewage & Category 3 Cleanup,Sub-service,Sewage backups,,sewage backup,Service page,Build 9,sewage backup,1600,31,
+194,Sewage & Category 3 Cleanup,Micro-service,Sewage backups,Sewage backup in basement,sewage backup in basement,Existing,Built,sewage backup in basement,720,1,/blog/sewage-backup-in-basement/
+195,Sewage & Category 3 Cleanup,Micro-service,Sewage backups,Toilet backflow,toilet backing up,Guide,Build 14,toilet backing up,720,26,
+196,Sewage & Category 3 Cleanup,Micro-service,Sewage backups,Septic overflow,septic tank overflow,Service page,Build 10,septic tank overflow,390,14,
+197,Sewage & Category 3 Cleanup,Sub-service,Black water cleanup,,black water cleanup,Service page,Build 11,black water cleanup,70,11,
+198,Sewage & Category 3 Cleanup,Micro-service,Black water cleanup,Black water vs gray water,grey water vs black water,Guide,Build 15,grey water vs black water,480,15,
+199,Sewage & Category 3 Cleanup,Micro-service,Black water cleanup,Sewage disinfection,how to clean up sewage,Guide,Build 17,how to clean up a sewage spill outdoors,110,21,
+200,Sewage & Category 3 Cleanup,Sub-service,Biohazard cleanup,,biohazard cleanup,No page (out of scope),,biohazard cleanup,9900,9,biohazard/trauma cleaning trade; mention in parent page from the water damage side
+201,Sewage & Category 3 Cleanup,Micro-service,Biohazard cleanup,Biohazard waste disposal,biohazard waste disposal,No page (out of scope),,biohazard waste disposal,1300,50,biohazard waste trade; mention in parent page from the water damage side
+202,Sewage & Category 3 Cleanup,Sub-service,Backflow prevention,,backwater valve,Guide,Build 13,backwater valve,3600,13,
+203,Sewage & Category 3 Cleanup,Micro-service,Backflow prevention,Sewer line repair,sewer line repair,No page (out of scope),,sewer line repair,90500,12,sewer repair (plumber); mention in parent page from the water damage side
+204,Sewage & Category 3 Cleanup,Micro-service,Backflow prevention,Sewer cleanout install,sewer cleanout,No page (out of scope),,sewer cleanout,6600,18,plumbing; mention in parent page from the water damage side
+205,Mold Remediation,Service,,,mold remediation,Existing,Built,mold remediation,201000,71,/services/mold-remediation/
+206,Mold Remediation,Sub-service,Mold inspection & testing,,mold inspection,Service page,Build 9,mold inspection,27100,60,
+207,Mold Remediation,Micro-service,Mold inspection & testing,Mold testing,mold testing,Service page,Build 9,mold testing,18100,56,
+208,Mold Remediation,Micro-service,Mold inspection & testing,Air sampling,mold air test,Guide,Build 14,mold air test,1300,47,
+209,Mold Remediation,Micro-service,Mold inspection & testing,Post-remediation verification,post remediation verification,Guide,Build 15,post remediation verification,320,0,
+210,Mold Remediation,Sub-service,Containment,,mold containment,Guide,Build 17,mold containment,70,13,
+211,Mold Remediation,Micro-service,Containment,HEPA air scrubbers,hepa air scrubber,Guide,Build 13,hepa air scrubber,2900,28,
+212,Mold Remediation,Sub-service,Mold removal,,mold removal,Service page,Build 9,mold removal,110000,53,
+213,Mold Remediation,Micro-service,Mold removal,Black mold removal,black mold removal,Service page,Build 9,black mold removal,60500,47,
+214,Mold Remediation,Micro-service,Mold removal,Dry-ice blasting,dry ice blasting mold,Guide,Build 16,dry ice blasting for mold remediation,140,1,
+215,Mold Remediation,Micro-service,Mold removal,Mold after water damage,mold after water damage,Existing,Built,mold after water damage,210,19,/blog/mold-after-water-damage/
+216,Mold Remediation,Sub-service,Mold by area,,mold in house,Guide,Build 13,mold in house,2900,45,
+217,Mold Remediation,Micro-service,Mold by area,Attic mold,attic mold removal,Service page,Build 9,attic mold removal,3600,30,
+218,Mold Remediation,Micro-service,Mold by area,Basement mold,basement mold removal,Service page,Build 9,basement mold removal,5400,39,
+219,Mold Remediation,Micro-service,Mold by area,Bathroom mold,bathroom mold,Guide,Build 14,bathroom mold,1600,27,
+220,Mold Remediation,Micro-service,Mold by area,Crawl space mold,crawl space mold,Service page,Build 9,crawl space mold,8100,1,
+221,HVAC Water Damage & Related Services,Service,,,hvac water damage,Service page,Build 8,hvac / ac drain line leak water damage,320,9,
+222,HVAC Water Damage & Related Services,Sub-service,AC condensate leaks,,ac leaking water,Service page,Build 8,ac leaking water,3600,35,
+223,HVAC Water Damage & Related Services,Micro-service,AC condensate leaks,Clogged condensate drain,ac condensate drain line clogged,Guide,Build 17,ac condensate drain line clogged,110,8,
+224,HVAC Water Damage & Related Services,Micro-service,AC condensate leaks,Drain line flushing,how to clean ac drain line,Guide,Build 14,how to clean ac drain line,1600,16,
+225,HVAC Water Damage & Related Services,Micro-service,AC condensate leaks,Drain pan overflow,ac drain pan full of water,Guide,Build 16,ac drain pan full of water,210,8,
+226,HVAC Water Damage & Related Services,Micro-service,AC condensate leaks,Drain pan replacement,ac drain pan replacement,No page (out of scope),,ac drain pan replacement,590,11,HVAC repair; mention in parent page from the water damage side
+227,HVAC Water Damage & Related Services,Micro-service,AC condensate leaks,Float (safety) switch install,ac float switch,No page (out of scope),,ac float switch,1900,15,HVAC repair; mention in parent page from the water damage side
+228,HVAC Water Damage & Related Services,Micro-service,AC condensate leaks,Condensate pump repair,condensate pump,No page (out of scope),,condensate pump,14800,31,HVAC repair; mention in parent page from the water damage side
+229,HVAC Water Damage & Related Services,Micro-service,AC condensate leaks,Attic AC ceiling leak,ac leaking water through ceiling,Service page,Build 8,ac leaking water through ceiling,20,2,
+230,HVAC Water Damage & Related Services,Sub-service,Air handlers & furnaces,,furnace leaking water,Service page,Build 8,furnace leaking water,1600,16,
+231,HVAC Water Damage & Related Services,Micro-service,Air handlers & furnaces,Air handler leaking,air handler leaking water,Service page,Build 8,air handler leaking water,480,18,
+232,HVAC Water Damage & Related Services,Micro-service,Air handlers & furnaces,Flooded furnace,furnace flooded,Service page,Build 8,furnace flooded,20,23,
+233,HVAC Water Damage & Related Services,Micro-service,Air handlers & furnaces,Water-damaged control board,furnace control board water damage,No page (out of scope),,furnace control board water damage,0,5,HVAC repair; mention in parent page from the water damage side
+234,HVAC Water Damage & Related Services,Sub-service,Evaporator coils,,evaporator coil leak,No page (out of scope),,evaporator coil leak,590,4,HVAC repair; mention in parent page from the water damage side
+235,HVAC Water Damage & Related Services,Micro-service,Evaporator coils,Frozen AC coil,ac coil frozen,No page (out of scope),,ac coil frozen,210,20,HVAC repair; mention in parent page from the water damage side
+236,HVAC Water Damage & Related Services,Micro-service,Evaporator coils,Coil cleaning,evaporator coil cleaning,No page (out of scope),,evaporator coil cleaning,880,27,HVAC maintenance; mention in parent page from the water damage side
+237,HVAC Water Damage & Related Services,Sub-service,Ductwork,,duct cleaning,No page (out of scope),,duct cleaning,110000,63,HVAC duct cleaning; mention in parent page from the water damage side
+238,HVAC Water Damage & Related Services,Micro-service,Ductwork,Flooded duct cleaning,flooded ductwork,Service page,Build 8,flooded ductwork,20,18,
+239,HVAC Water Damage & Related Services,Micro-service,Ductwork,Duct replacement,ductwork replacement,No page (out of scope),,ductwork replacement,1900,43,HVAC install; mention in parent page from the water damage side
+240,HVAC Water Damage & Related Services,Micro-service,Ductwork,Duct sanitizing,duct sanitizing,No page (out of scope),,duct sanitizing,210,20,HVAC duct cleaning; mention in parent page from the water damage side
+241,HVAC Water Damage & Related Services,Micro-service,Ductwork,Water in ductwork,water in ductwork,Service page,Build 8,water in ductwork,90,6,
+242,HVAC Water Damage & Related Services,Sub-service,HVAC mold,,mold in air ducts,Service page,Build 8,mold in air ducts,2900,17,
+243,HVAC Water Damage & Related Services,Micro-service,HVAC mold,Mold on AC coil,mold on ac coil,No page (out of scope),,mold on ac coils,260,14,HVAC repair; mention in parent page from the water damage side
+244,HVAC Water Damage & Related Services,Micro-service,HVAC mold,HVAC UV light,uv light for hvac,No page (out of scope),,uv light for hvac,5400,26,HVAC product; mention in parent page from the water damage side
+245,HVAC Water Damage & Related Services,Micro-service,HVAC mold,Mold in AC unit,mold in ac unit,No page (out of scope),,mold in ac unit,1900,29,HVAC repair; mention in parent page from the water damage side
+246,HVAC Water Damage & Related Services,Sub-service,Mini-splits & heat pumps,,mini split leaking water,Service page,Build 8,mini split leaking water,590,21,
+247,HVAC Water Damage & Related Services,Micro-service,Mini-splits & heat pumps,Mini split drain line,mini split drain line,No page (out of scope),,mini split drain line,590,5,HVAC maintenance; mention in parent page from the water damage side
+248,HVAC Water Damage & Related Services,Micro-service,Mini-splits & heat pumps,Heat pump leaking water,heat pump leaking water,Service page,Build 8,heat pump leaking water,170,15,
+249,HVAC Water Damage & Related Services,Sub-service,Boilers & hydronic heat,,boiler leaking water,Service page,Build 8,boiler leaking water,720,5,
+250,HVAC Water Damage & Related Services,Micro-service,Boilers & hydronic heat,Radiator leak,radiator leaking water,Service page,Build 8,radiator leaking water,390,22,
+251,HVAC Water Damage & Related Services,Micro-service,Boilers & hydronic heat,Baseboard heater leak,baseboard heater leaking water,Service page,Build 8,baseboard heat leaking water,30,,
+252,HVAC Water Damage & Related Services,Micro-service,Boilers & hydronic heat,Radiant floor heating leak,radiant floor heating leak,Service page,Build 8,can radiant floor heating leak,20,,
+253,HVAC Water Damage & Related Services,Micro-service,Boilers & hydronic heat,Expansion tank failure,boiler expansion tank,No page (out of scope),,boiler expansion tank,2400,6,HVAC/boiler repair; mention in parent page from the water damage side
+254,HVAC Water Damage & Related Services,Sub-service,Evaporative (swamp) coolers,,swamp cooler leaking,Guide,Build 16,swamp cooler leaking water on roof,140,12,
+255,HVAC Water Damage & Related Services,Micro-service,Evaporative (swamp) coolers,Swamp cooler float valve,swamp cooler float valve,No page (out of scope),,swamp cooler float valve,880,16,HVAC repair; mention in parent page from the water damage side
+256,HVAC Water Damage & Related Services,Micro-service,Evaporative (swamp) coolers,Swamp cooler winterizing,winterize swamp cooler,Guide,Build 16,winterize swamp cooler,260,4,
+257,HVAC Water Damage & Related Services,Sub-service,Humidity control,,whole house dehumidifier,No page (out of scope),,whole house dehumidifier,14800,19,HVAC install; mention in parent page from the water damage side
+258,HVAC Water Damage & Related Services,Micro-service,Humidity control,Whole-house humidifier leak,whole house humidifier leaking,Guide,Build 18,whole house humidifier leaking,20,18,
+259,HVAC Water Damage & Related Services,Micro-service,Humidity control,ERV/HRV ventilation,erv system,No page (out of scope),,erv system,5400,30,HVAC install; mention in parent page from the water damage side
+260,HVAC Water Damage & Related Services,Micro-service,Humidity control,Indoor humidity level,ideal indoor humidity,Guide,Build 13,ideal indoor humidity,4400,49,
+261,HVAC Water Damage & Related Services,Sub-service,Flooded outdoor units,,flooded ac unit,Service page,Build 8,flooded ac unit,20,6,
+262,HVAC Water Damage & Related Services,Micro-service,Flooded outdoor units,Flooded heat pump,heat pump flooded,Service page,Build 8,heat pump flooded,0,16,
+263,HVAC Water Damage & Related Services,Sub-service,AC drain line maintenance,,ac drain line cleaning,Guide,Build 14,ac drain line cleaning,590,11,
+264,HVAC Water Damage & Related Services,Micro-service,AC drain line maintenance,AC drain line vinegar,vinegar in ac drain line,Guide,Build 15,vinegar in ac drain line,320,15,
+265,Contents Restoration & Pack-Out,Service,,,contents restoration,Service page,Build 8,contents restoration,590,14,
+266,Contents Restoration & Pack-Out,Sub-service,Pack-out,,pack out services,Service page,Build 10,pack out services,260,5,
+267,Contents Restoration & Pack-Out,Micro-service,Pack-out,Contents storage,contents storage water damage,Service page,Build 12,contents storage water damage,0,,
+268,Contents Restoration & Pack-Out,Sub-service,Contents cleaning,,water damaged furniture,Service page,Build 10,water damaged furniture,320,12,
+269,Contents Restoration & Pack-Out,Micro-service,Contents cleaning,Upholstery drying,water damaged couch,Guide,Build 15,water damaged couch,480,2,
+270,Contents Restoration & Pack-Out,Micro-service,Contents cleaning,Rug cleaning,water damaged rug,Service page,Build 10,rug water damage,210,0,
+271,Contents Restoration & Pack-Out,Sub-service,Specialty recovery,,document restoration,Service page,Build 10,document restoration,720,25,
+272,Contents Restoration & Pack-Out,Micro-service,Specialty recovery,Document freeze-drying,freeze drying documents,Service page,Build 11,document freeze drying,70,10,
+273,Contents Restoration & Pack-Out,Micro-service,Specialty recovery,Water-damaged photos,how to save water damaged photos,Guide,Build 18,how to save water damaged photos,20,17,
+274,Contents Restoration & Pack-Out,Micro-service,Specialty recovery,Water-damaged books,how to dry wet books,Guide,Build 16,how to dry wet books,140,34,
+275,Contents Restoration & Pack-Out,Micro-service,Specialty recovery,Electronics recovery,water damaged electronics,Service page,Build 11,water damage electronics,50,17,
+276,Odor Removal & Deodorization,Service,,,water damage smell,Service page,Build 8,water damage smell,50,2,
+277,Odor Removal & Deodorization,Sub-service,Odor sources,,musty smell in house,Guide,Build 13,musty smell in house,3600,6,
+278,Odor Removal & Deodorization,Micro-service,Odor sources,Wet carpet smell,wet carpet smell,Guide,Build 15,wet carpet smell,390,18,
+279,Odor Removal & Deodorization,Micro-service,Odor sources,Sewage smell,sewage smell in house,Guide,Build 14,sewage smell in house,1600,6,
+280,Odor Removal & Deodorization,Sub-service,Deodorization methods,,odor removal service,Service page,Build 9,odor removal service,2900,15,
+281,Odor Removal & Deodorization,Micro-service,Deodorization methods,Thermal fogging,thermal fogging,Guide,Build 15,thermal fogging,320,5,
+282,Odor Removal & Deodorization,Micro-service,Deodorization methods,Hydroxyl generators,hydroxyl generator,Guide,Build 14,hydroxyl generator,1600,7,
+283,Odor Removal & Deodorization,Micro-service,Deodorization methods,Ozone treatment,ozone generator,Guide,Build 13,ozone generator,60500,51,
+284,Water Damage Repair & Reconstruction,Service,,,water damage repair,Existing,Built,water damage repair,49500,49,/services/water-damage-repair/
+285,Water Damage Repair & Reconstruction,Sub-service,Drywall & plaster,,drywall repair,No page (out of scope),,drywall repair,90500,50,general drywall contractor; mention in parent page from the water damage side
+286,Water Damage Repair & Reconstruction,Micro-service,Drywall & plaster,Texture matching,ceiling texture repair,Service page,Build 10,textured ceiling repair,390,29,
+287,Water Damage Repair & Reconstruction,Sub-service,Painting,,water stain primer,Guide,Build 15,stain blocking primer for water stains,480,17,
+288,Water Damage Repair & Reconstruction,Micro-service,Painting,Ceiling repainting,paint over water stain on ceiling,Guide,Build 16,painting over water stains on ceiling,210,6,
+289,Water Damage Repair & Reconstruction,Sub-service,Flooring install,,flooring installation,No page (out of scope),,flooring installation,18100,49,general flooring contractor; mention in parent page from the water damage side
+290,Water Damage Repair & Reconstruction,Micro-service,Flooring install,Hardwood replacement,hardwood floor replacement,Service page,Build 11,hardwood floor replacement,140,52,
+291,Water Damage Repair & Reconstruction,Micro-service,Flooring install,Subfloor install,subfloor replacement,Service page,Build 10,subfloor replacement,480,22,
+292,Water Damage Repair & Reconstruction,Sub-service,Structural repair,,rotted subfloor repair,Service page,Build 12,rotted subfloor repair,20,23,
+293,Water Damage Repair & Reconstruction,Micro-service,Structural repair,Joist sistering,sister floor joist,Guide,Build 16,sister floor joist,210,9,
+294,Water Damage Repair & Reconstruction,Micro-service,Structural repair,Sill plate & rim joist rot,rim joist rot repair,Service page,Build 12,how to repair rotted rim joist,20,,
+295,Water Damage Repair & Reconstruction,Sub-service,Bath & kitchen rebuild,,bathroom water damage repair,Service page,Build 11,repair bathroom wall water damage,140,5,
+296,Water Damage Repair & Reconstruction,Micro-service,Bath & kitchen rebuild,Shower rebuild,shower water damage repair,Service page,Build 10,shower leak water damage repair,260,10,
+297,Water Damage Repair & Reconstruction,Sub-service,Exterior repairs,,stucco water damage,Service page,Build 11,stucco water damage,110,11,
+298,Water Damage Repair & Reconstruction,Micro-service,Exterior repairs,Siding water damage,siding water damage,Service page,Build 10,siding water damage,210,1,
+299,Fire Sprinkler & Firefighting Water Damage,Service,,,fire sprinkler water damage,Service page,Build 8,fire sprinkler water damage,50,4,
+300,Fire Sprinkler & Firefighting Water Damage,Sub-service,Sprinkler discharge,,fire sprinkler leak,Service page,Build 11,fire sprinkler leaking,170,6,
+301,Fire Sprinkler & Firefighting Water Damage,Micro-service,Sprinkler discharge,Frozen sprinkler line burst,frozen sprinkler pipe,Guide,Build 17,frozen fire sprinkler pipes,50,6,
+302,Fire Sprinkler & Firefighting Water Damage,Sub-service,After a fire,,fire and water damage restoration,Service page,Build 9,fire and water damage restoration,2900,36,
+303,Fire Sprinkler & Firefighting Water Damage,Micro-service,After a fire,Firefighting water cleanup,water damage after fire,Service page,Build 11,water damage after fire,50,4,
+304,Commercial & Industrial Water Damage,Service,,,commercial water damage restoration,Existing,Built,commercial water damage restoration,8100,8,/services/commercial-water-damage/
+305,Commercial & Industrial Water Damage,Sub-service,Property types,,commercial water damage,Service page,Build 9,commercial water damage,2400,13,
+306,Commercial & Industrial Water Damage,Micro-service,Property types,Office water damage,office water damage,Service page,Build 11,medical office water damage claim,70,,
+307,Commercial & Industrial Water Damage,Micro-service,Property types,Restaurant water damage,restaurant flood,Service page,Build 12,restaurant flood,0,,
+308,Commercial & Industrial Water Damage,Micro-service,Property types,Hotel water damage,hotel water damage,Service page,Build 11,hotel water damage restoration,90,3,
+309,Commercial & Industrial Water Damage,Micro-service,Property types,School water damage,school water damage,Service page,Build 12,school water damage,20,22,
+310,Commercial & Industrial Water Damage,Micro-service,Property types,Warehouse water damage,warehouse water damage,Service page,Build 11,warehouse water damage repair,110,0,
+311,Commercial & Industrial Water Damage,Sub-service,Commercial services,,large loss restoration,Service page,Build 10,large loss restoration,390,10,
+312,Commercial & Industrial Water Damage,Micro-service,Commercial services,Data center water damage,data center water damage,Service page,Build 12,data center water damage prevention,20,,
+313,Commercial & Industrial Water Damage,Micro-service,Commercial services,Business continuity,business continuity planning,No page (out of scope),,business continuity planning,2400,64,business consulting; mention in parent page from the water damage side
+314,Commercial & Industrial Water Damage,Sub-service,Pre-loss planning,,emergency response plan,Guide,Build 14,emergency response plan,720,45,
+315,Special Property Types,Service,,,water damage restoration,Service page,Build 8,water damage restoration,165000,63,"Hub for property types; primary keyword 'water damage in condos, apartments and mobile homes' (home page keeps 'water damage restoration')"
+316,Special Property Types,Sub-service,Condos & multi-unit,,condo water damage,Service page,Build 10,condo insurance coverage for water damage,590,5,
+317,Special Property Types,Micro-service,Condos & multi-unit,Leak from unit above,water leak from upstairs neighbor,Guide,Build 18,water leak from upstairs neighbor,20,8,
+318,Special Property Types,Micro-service,Condos & multi-unit,Apartment water damage,apartment water damage,Service page,Build 10,water damage in apartment,210,12,
+319,Special Property Types,Sub-service,Mobile & manufactured homes,,mobile home water damage,Service page,Build 11,water damage mobile home floor repair,50,22,
+320,Special Property Types,Micro-service,Mobile & manufactured homes,Mobile home subfloor,mobile home subfloor replacement,Service page,Build 10,mobile home subfloor replacement cost,210,15,
+321,Special Property Types,Micro-service,Mobile & manufactured homes,Belly wrap repair,mobile home belly wrap repair,Service page,Build 11,mobile home belly wrap repair,70,16,
+322,Special Property Types,Sub-service,Historic homes,,historic home restoration,Service page,Build 10,historic home restoration,320,10,
+323,Special Property Types,Sub-service,Rentals & property management,,water damage in rental property,Guide,Build 18,who pays for water damage in a rental property,20,,
+324,Special Property Types,Micro-service,Rentals & property management,Landlord responsibility,landlord responsibility water damage,Guide,Build 17,is landlord responsible for water damage to tenant property,40,2,
+325,Special Property Types,Sub-service,"Vehicles, RVs & boats",,flood damaged car,No page (out of scope),,car flood damage diagnosis,1900,28,auto repair; mention in parent page from the water damage side
+326,Special Property Types,Micro-service,"Vehicles, RVs & boats",RV water damage,rv water damage repair,No page (out of scope),,rv water damage repair,320,35,RV repair shop; mention in parent page from the water damage side
+327,Special Property Types,Micro-service,"Vehicles, RVs & boats",Boat water damage,boat water damage,No page (out of scope),,water damaged boat interior restoration,70,1,marine repair; mention in parent page from the water damage side
+328,Insurance & Claims Services,Service,,,water damage insurance claim,Service page,Build 8,water damage insurance claim,720,53,
+329,Insurance & Claims Services,Sub-service,Claim support,,water damage claim,Guide,Build 15,water damage claim,320,8,
+330,Insurance & Claims Services,Micro-service,Claim support,Direct insurance billing,restoration company insurance billing,Guide,Build 17,water damage restoration companies that can bill insurance directly,90,11,
+331,Insurance & Claims Services,Micro-service,Claim support,Xactimate estimates,xactimate,No page (out of scope),,xactimate,18100,44,insurance software; mention in parent page from the water damage side
+332,Insurance & Claims Services,Micro-service,Claim support,Adjuster meetings,insurance adjuster water damage,Guide,Build 17,insurance adjuster water damage,110,8,
+333,Insurance & Claims Services,Sub-service,Policy types,,does homeowners insurance cover water damage,Existing,Built,does homeowners insurance cover water damage,3600,41,/blog/does-homeowners-insurance-cover-water-damage/
+334,Insurance & Claims Services,Micro-service,Policy types,Condo (HO-6),does condo insurance cover water damage,Existing,Built,does condo insurance cover water damage,480,16,/blog/does-condo-insurance-cover-water-damage/
+335,Insurance & Claims Services,Micro-service,Policy types,Renters (HO-4),does renters insurance cover water damage,Existing,Built,does renters insurance cover water damage,2900,24,/blog/does-renters-insurance-cover-water-damage/
+336,Insurance & Claims Services,Micro-service,Policy types,Flood (NFIP),flood insurance,Guide,Build 13,flood insurance,14800,69,
+337,Insurance & Claims Services,Micro-service,Policy types,Water backup coverage,water backup coverage,Guide,Build 14,water backup coverage,1600,4,
+338,Insurance & Claims Services,Sub-service,Claim disputes,,water damage claim denied,Guide,Build 16,denied water damage claim attorney,260,15,
+339,Insurance & Claims Services,Micro-service,Claim disputes,Public adjuster,public adjuster,Guide,Build 13,public adjuster,9900,41,
+340,"Prevention, Monitoring & Maintenance",Service,,,water damage prevention,Service page,Build 8,water damage prevention,320,6,
+341,"Prevention, Monitoring & Maintenance",Sub-service,Leak detection devices,,water leak detector,Guide,Build 13,water leak detector,9900,42,
+342,"Prevention, Monitoring & Maintenance",Micro-service,Leak detection devices,Smart water sensors,smart water leak detector,Guide,Build 14,smart water leak detector,1900,48,
+343,"Prevention, Monitoring & Maintenance",Micro-service,Leak detection devices,Automatic shutoff valve,automatic water shut off valve,Guide,Build 13,automatic water shut off valve,2400,13,
+344,"Prevention, Monitoring & Maintenance",Sub-service,Plumbing upgrades,,repiping,No page (out of scope),,repiping,8100,8,plumbing (repiping); mention in parent page from the water damage side
+345,"Prevention, Monitoring & Maintenance",Micro-service,Plumbing upgrades,Pressure regulator,water pressure regulator,Guide,Build 13,water pressure regulator,14800,46,
+346,"Prevention, Monitoring & Maintenance",Micro-service,Plumbing upgrades,Braided supply lines,braided water supply line,Guide,Build 15,braided stainless steel water supply line,320,19,
+347,"Prevention, Monitoring & Maintenance",Sub-service,Seasonal maintenance,,winterize house,Guide,Build 14,winterize house,1000,27,
+348,"Prevention, Monitoring & Maintenance",Micro-service,Seasonal maintenance,Gutter cleaning,gutter cleaning,No page (out of scope),,gutter cleaning,74000,44,gutter cleaning; mention in parent page from the water damage side
+349,"Prevention, Monitoring & Maintenance",Micro-service,Seasonal maintenance,Water heater flushing,how to flush water heater,Guide,Build 13,how to flush water heater,5400,45,
+350,"Prevention, Monitoring & Maintenance",Sub-service,Exterior drainage,,yard drainage solutions,No page (out of scope),,yard drainage solutions,2900,33,landscape drainage; mention in parent page from the water damage side
+351,"Prevention, Monitoring & Maintenance",Micro-service,Exterior drainage,French drain,french drain,No page (out of scope),,french drain,60500,16,landscape drainage; mention in parent page from the water damage side
+352,"Prevention, Monitoring & Maintenance",Micro-service,Exterior drainage,Downspout extensions,downspout extension,Guide,Build 13,downspout extension,12100,33,
+353,"Prevention, Monitoring & Maintenance",Micro-service,Exterior drainage,Dry well,dry well,No page (out of scope),,dry well,6600,33,landscape drainage; mention in parent page from the water damage side
