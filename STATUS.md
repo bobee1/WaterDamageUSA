@@ -16,7 +16,17 @@ Last updated: 2026-12-11
 - Plan approved: one national brand, state → metro → city structure, all 50 states + DC, one toll-free number, Cloudflare free plan.
 - Owner decisions: brand DryFlare; own-business call routing; 24/7; 10+ years in business; legal owner Anjam Javed; toll-free 1-800-555-0199; email added after the domain is bought.
 
-## Current — Pre-Build 8 review (done)
+## Current — Build 8 Part 1: 5 service pages (done)
+- Owner: Build 8 split into batches of 5. Live: /services/emergency-water-damage/ (emergency water damage services, 880/mo), /services/water-leak-detection/ (water leak detection, 14,800), /services/appliance-leak-water-damage/ (appliance leak water damage cleanup), /services/basement-flooding/ (flooded basement 14,800 / basement flooding 12,100), /services/hvac-water-damage/ (HVAC / AC drain line leak water damage, 320).
+- Depth vs top-ranking competitors (body + FAQ): emergency 2,080 vs Paul Davis ~1,500; leak detection ~2,360 vs PuroClean ~2,300; appliance 1,681 vs ServiceMaster ~950; basement 1,772 vs SERVPRO ~300; HVAC ~1,470 vs Restoration 1 ~650. Hubs stay summary-level where future sub-service pages will own a term (e.g. slab leak detection, AC leaking water).
+- Each page: quick answer, decision tables, step lists, process, prevention, insurance and local notes, 7 FAQs, Service + FAQPage schema, 3–4 checked sources (EPA, CDC, FEMA, DOE, Triple-I), related services, guides and state links. Reading grade 6.0–6.9.
+- Photos: 7 new Pexels photos (WebP 1400 + 800); 3 first picks were already on city pages under other names, so the look-alike check caught them and they were swapped.
+- Linking: new services added to services.json (footer, sidebar, hub grid, schema catalog) and the services hub table; in-text links from 10 service pages and 9 guides; 189 city/state problem rows repointed to the matching new page.
+- Checks: audit 0 issues (244 pages; service cap raised to 2,800 words per owner rule); site audit clean; readability pass; uniqueness pass; Lighthouse 99–100 mobile and 100 desktop on all 5; no overflow at 4 widths on 243 pages.
+- Semrush API account is disabled (owner to contact Semrush); competitor depth was checked with web search.
+- Next: Build 8 Part 2 (next 5: contents restoration & pack-out, odor removal, fire sprinkler water damage, special property types hub, insurance & claims).
+
+## Previous — Pre-Build 8 review (done)
 - Keyword targeting: all 239 pages checked against the Semrush data. City pages target "water damage restoration {city}", state pages "water damage restoration in {state}", services and guides their validated terms. Fixed 6 titles/H1s that claimed terms the page plan gives to future pages: mold remediation H1 (dropped "mold removal"), flood ("flood cleanup"), sewage ("sewage backup"), water mitigation ("structural drying"), ceiling repair title ("stains"), frozen pipes guide title ("thaw"). Page plan #127 "water damaged ceiling repair" has the same Semrush term as the existing ceiling page, so it is now covered there (264 new pages planned, not 265).
 - Readability: the longer brand name pushed 13 state/city pages just over grade 9 (9.0–9.2). Fixed by cutting repeated brand mentions in templates ("Call us…", "Our crews cover…") and simplifying 3 sentences; all pages ≤ 9 again.
 - Caching: images re-made for the rename (default social image, app icons, 15 guide images) kept their file names under a 1-year immutable cache, so their URLs now carry `?v=2`. Audit ignores the version tag when checking files.
@@ -33,7 +43,7 @@ Last updated: 2026-12-11
 - On hold (owner): real phone number (placeholder 1-800-555-0199 stays for now), business email + Resend key, Search Console + GA4.
 - Research for the next phase: Semrush keyword tree (353 nodes) and Census list of 8,521 places with 5,000+ people.
 - Coverage plan (register #89–91): every keyword-tree node gets its own page (~343 new); any search counts as demand, even a Semrush 0; near-duplicates are separated by content clusters, each page owning one distinct primary keyword. Scope (register #92): water damage only; HVAC only where water damage is involved (16 service pages + ~8 prevention guides; no HVAC repair pages).
-- Page plan (register #93, `research/11-page-plan.csv`): 121 new service pages + 143 new guides = 264 new pages over Builds 8–18; 65 out-of-scope nodes get no page. Next: Build 8 (27 pages).
+- Page plan (register #93, `research/11-page-plan.csv`): 121 new service pages + 143 new guides = 264 new pages over Builds 8–18; 65 out-of-scope nodes get no page. Build 8 runs in batches of 5 (owner).
 
 ## Previous — Full-site audit and fixes (done)
 - Scope: all 239 pages checked for SEO, topical authority, bugs, speed and responsiveness. New whole-site checker `scripts/siteaudit.py` (broken links/images, titles, descriptions, canonicals, H1s, heading order, duplicate IDs, JSON-LD, orphans, sitemap, redirects, page weight).

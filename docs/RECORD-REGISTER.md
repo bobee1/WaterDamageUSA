@@ -97,6 +97,9 @@ A dated log of every step. Newest entries at the bottom of each build. Status: D
 | 92 | 2026-12-11 | Rule | Owner rule: site covers water damage only. HVAC only where water damage is involved: 16 HVAC water-damage service pages (AC/air handler/mini-split/heat pump/boiler/radiator/baseboard/radiant/furnace leaks, flooded furnace/ductwork/AC/heat pump, water in ductwork, mold in air ducts); ~8 DIY HVAC questions become prevention guides linking to them; HVAC repair/maintenance terms (condensate pump, float switch, coils, duct cleaning, UV light, ERV, etc.) get no service pages, only water-damage mentions | Standing | Same filter applies to other non-water-damage terms in the tree |
 | 93 | 2026-12-11 | Plan | Scope pass on all 353 nodes: 122 new service pages, 143 new guides, 23 already built, 65 out of scope (no page; water-damage mention only). Build 8 = 11 missing main services + 16 HVAC water-damage pages (27); Builds 9–12 services, 13–18 guides | Awaiting approval | `research/11-page-plan.csv`; Claude Sheet "DryRestorians page plan" |
 | 94 | 2026-12-11 | Review | Pre-Build 8 review: keyword ownership fixed on 6 titles/H1s; plan #127 folded into the existing ceiling page; readability back ≤ 9 on 13 pages; `?v=2` on re-made images; live checks, Lighthouse 99–100, no overflow at 4 widths | Done | www → apex 301 added by owner in Cloudflare; verified |
+| 95 | 2026-12-11 | 8.1 | Build 8 Part 1 (owner: batches of 5): emergency water damage services, water leak detection, appliance leak water damage, flooded basement & crawl space, HVAC water damage. 1,800–2,700 words each (body+FAQ ≥ top competitor: Paul Davis ~1,500, PuroClean ~2,300, ServiceMaster ~950, SERVPRO ~300, Restoration 1 ~650); 7 FAQs, Service+FAQ schema, sources checked | Done | Semrush API account disabled; used validated keyword workbook + web search for competitors |
+| 96 | 2026-12-11 | 8.1 | Internal links: services.json (15 services, footer/sidebar/hub grid), services hub "which service" table, 10 service pages + 9 guides link in-text to the new pages; 189 city/state problem-table rows repointed to the matching new page (basement 119, leak detection 31, appliance 26, HVAC 13) | Done | |
+| 97 | 2026-12-11 | 8.1 | Audit service-page word cap raised 1,700 → 2,800 (owner rule: not thinner than top competitor) | Done | |
 | 91 | 2026-12-11 | Rule | Owner rule: near-duplicate terms are handled in content clusters (service hub → sub-service → micro-service), not merged. Each page owns one distinct primary keyword and angle; related terms link to it rather than target it | Standing | |
 
 ## Image register
@@ -114,6 +117,13 @@ A dated log of every step. Newest entries at the bottom of each build. Status: D
 | commercial-office-floor(.webp, -800) | Pexels photo 5483233 | Commercial water damage |
 | Inline SVG: drying setup, water categories | Original illustrations | Water mitigation, sewage cleanup |
 | blog/*.webp, blog/*.jpg (10 guides) | Original branded graphics | Guide featured images and social cards |
+| water-on-entryway-floor-beside-bucket(.webp, -800) | Pexels photo 18108043 | Emergency water damage services |
+| thermal-imaging-tablet-screen(.webp, -800) | Pexels photo 7859787 | Water leak detection (hero) |
+| household-water-meters-on-pipes(.webp, -800) | Pexels photo 4494656 | Water leak detection (meter test) |
+| laundry-room-washer-dryer-water-heater(.webp, -800) | Pexels photo 28479466 | Appliance leak water damage |
+| unfinished-basement-concrete-floor-stairs(.webp, -800) | Pexels photo 40440109 | Flooded basement & crawl space |
+| basement-furnace-ductwork-water-heater(.webp, -800) | Pexels photo 41329784 | HVAC water damage (hero) |
+| wall-mounted-mini-split-air-conditioner(.webp, -800) | Pexels photo 38788452 | HVAC water damage (mini-split) |
 | img/p/*.webp (230 files) | Pexels; IDs in each file name and in `src/photos.json` | One photo per state/city page, never reused; 104 held for future city pages |
 
 Pexels license: free to use, no attribution required. Credits are not shown on the site.
