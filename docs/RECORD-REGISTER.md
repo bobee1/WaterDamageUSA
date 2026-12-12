@@ -92,7 +92,9 @@ A dated log of every step. Newest entries at the bottom of each build. Status: D
 | 86 | 2026-12-11 | Research | Semrush keyword tree: 21 services → 93 sub-services → 239 micro-services (353 nodes, 64 HVAC), US volume/KD/CPC from Keyword Magic + Keyword Overview bulk | Done | Workbook `Water-Damage-Services-Semrush-Keyword-Tree.xlsx` (delivered to owner) |
 | 87 | 2026-12-11 | Research | Census place list: 8,521 places with 5,000+ people (4,935 incorporated, 1,587 towns/townships, 1,999 CDPs) compared across 2020 Census, estimates base, V2024, V2025 and ACS 2020–2024 | Done | Claude Sheet "US cities 5,000+ population comparison" |
 | 88 | — | Launch | Real toll-free number; business email + Resend key; Google Search Console + GA4 | Waiting | Owner: phone and email on hold; GSC/GA4 soon |
-| 89 | — | Plan | Coverage plan for keyword tree + Census places (services, sub-services, city tiers, ZIP/neighborhood coverage) | Proposed | Awaiting owner approval |
+| 89 | 2026-12-11 | Plan | Coverage plan: every node of the keyword tree (21 services, 93 sub-services, 239 micro-services) gets its own page; ~343 new pages. Build 8 = 11 missing services + HVAC sub-services | Approved in principle | City format still open (data-driven pages under 50K? county pages vs individual small-town pages) |
+| 90 | 2026-12-11 | Rule | Owner rule: any search counts as valid demand, even 1 or a Semrush "0" (no data ≠ no demand). No volume cut-off for pages | Standing | |
+| 91 | 2026-12-11 | Rule | Owner rule: near-duplicate terms are handled in content clusters (service hub → sub-service → micro-service), not merged. Each page owns one distinct primary keyword and angle; related terms link to it rather than target it | Standing | |
 
 ## Image register
 | File | Source | Used on |
