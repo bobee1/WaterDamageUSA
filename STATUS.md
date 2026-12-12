@@ -16,7 +16,15 @@ Last updated: 2026-12-11
 - Plan approved: one national brand, state → metro → city structure, all 50 states + DC, one toll-free number, Cloudflare free plan.
 - Owner decisions: brand DryFlare; own-business call routing; 24/7; 10+ years in business; legal owner Anjam Javed; toll-free 1-800-555-0199; email added after the domain is bought.
 
-## Current — Rename to DryRestorians and go live (done)
+## Current — Pre-Build 8 review (done)
+- Keyword targeting: all 239 pages checked against the Semrush data. City pages target "water damage restoration {city}", state pages "water damage restoration in {state}", services and guides their validated terms. Fixed 6 titles/H1s that claimed terms the page plan gives to future pages: mold remediation H1 (dropped "mold removal"), flood ("flood cleanup"), sewage ("sewage backup"), water mitigation ("structural drying"), ceiling repair title ("stains"), frozen pipes guide title ("thaw"). Page plan #127 "water damaged ceiling repair" has the same Semrush term as the existing ceiling page, so it is now covered there (264 new pages planned, not 265).
+- Readability: the longer brand name pushed 13 state/city pages just over grade 9 (9.0–9.2). Fixed by cutting repeated brand mentions in templates ("Call us…", "Our crews cover…") and simplifying 3 sentences; all pages ≤ 9 again.
+- Caching: images re-made for the rename (default social image, app icons, 15 guide images) kept their file names under a 1-year immutable cache, so their URLs now carry `?v=2`. Audit ignores the version tag when checking files.
+- Live checks on dryrestorians.us: all 238 sitemap URLs return 200; `/services` and `/index.html` redirect; 404 returns 404; HTTPS, HSTS, CSP and cache headers present; dryrestorians.pages.dev sends noindex with canonical to dryrestorians.us.
+- Speed and devices: Lighthouse mobile 99–100 and desktop 100 in all four categories on home, service, guide, state and city pages (mobile LCP 1.1–1.8 s, CLS 0); no horizontal overflow on any page at 360/768/1024/1440; no JavaScript errors.
+- Open (owner, Cloudflare dashboard): www.dryrestorians.us serves a full copy of the site instead of a 301 to dryrestorians.us. Canonicals point to the main domain, but a redirect rule is the proper fix.
+
+## Previous — Rename to DryRestorians and go live (done)
 - Live at **https://dryrestorians.us** (owner connected the domain to the Cloudflare Pages project). Brand is now **DryRestorians** (was DryFlare).
 - Changed everywhere: page text, titles, meta descriptions, schema, canonical URLs, sitemap, robots.txt, logo and wordmark (Inter Display ExtraBold outlines, `scripts/make_logo.py`), favicon and app icons, default social image, all 15 guide images, manifest, lead email template. Brand files renamed `img/brand/dryrestorians-*.svg`.
 - Search: every page except the 404 sends `index,follow`; robots.txt allows all and points to the dryrestorians.us sitemap. Only the `*.pages.dev` copy keeps `X-Robots-Tag: noindex`, so Google indexes one copy (dryrestorians.us), not two.
@@ -25,7 +33,7 @@ Last updated: 2026-12-11
 - On hold (owner): real phone number (placeholder 1-800-555-0199 stays for now), business email + Resend key, Search Console + GA4.
 - Research for the next phase: Semrush keyword tree (353 nodes) and Census list of 8,521 places with 5,000+ people.
 - Coverage plan (register #89–91): every keyword-tree node gets its own page (~343 new); any search counts as demand, even a Semrush 0; near-duplicates are separated by content clusters, each page owning one distinct primary keyword. Scope (register #92): water damage only; HVAC only where water damage is involved (16 service pages + ~8 prevention guides; no HVAC repair pages).
-- Page plan (register #93, `research/11-page-plan.csv`): 122 new service pages + 143 new guides = 265 new pages over Builds 8–18; 65 out-of-scope nodes get no page. Next: Build 8 (27 pages) once the owner approves the list.
+- Page plan (register #93, `research/11-page-plan.csv`): 121 new service pages + 143 new guides = 264 new pages over Builds 8–18; 65 out-of-scope nodes get no page. Next: Build 8 (27 pages).
 
 ## Previous — Full-site audit and fixes (done)
 - Scope: all 239 pages checked for SEO, topical authority, bugs, speed and responsiveness. New whole-site checker `scripts/siteaudit.py` (broken links/images, titles, descriptions, canonicals, H1s, heading order, duplicate IDs, JSON-LD, orphans, sitemap, redirects, page weight).
@@ -98,10 +106,10 @@ Last updated: 2026-12-11
 
 ## Deployment
 - Live domain: https://dryrestorians.us (since 2026-12-11).
-- Host: Cloudflare Pages, project `dryflare` (name kept; it isn't public), Git-connected to `bobee1/WaterDamageUSA` (branch `main`). Live at https://dryflare.pages.dev/ (new project created 2026-11-19 after the rename; the old drybeacon project can be deleted); pushes to `main` redeploy automatically (confirmed).
+- Host: Cloudflare Pages, project now served at dryrestorians.pages.dev (noindexed), Git-connected to `bobee1/WaterDamageUSA` (branch `main`). Live at https://dryflare.pages.dev/ (new project created 2026-11-19 after the rename; the old drybeacon project can be deleted); pushes to `main` redeploy automatically (confirmed).
 - Settings: framework preset None, no build command, build output directory `public`, root directory blank. `functions/` is picked up automatically for the contact form.
 - Live checks (2026-11-19): all 133 sitemap URLs return 200; 404 page returns 404 with noindex; security headers (CSP, HSTS, X-Frame-Options) present; images served as WebP with a 1-year cache; `/services` redirects to `/services/`; contact form endpoint answers (validation works; email sending waits for Resend keys).
-- The `dryflare.pages.dev` copy sends `X-Robots-Tag: noindex` (set in `_headers`) so only dryrestorians.us is indexed.
+- The `*.pages.dev` copy sends `X-Robots-Tag: noindex` (set in `_headers`) so only dryrestorians.us is indexed.
 
 ## Open items
 - **Phone number:** 1-800-555-0199 is in the 555-01xx range reserved for fiction and cannot receive calls. Replace `phone_display` / `phone_e164` in `src/site.json` (owner will supply).

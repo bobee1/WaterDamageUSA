@@ -117,7 +117,7 @@ def main():
                 problems.append((rel, f"img missing alt {img.get('src')}"))
             if not (img.get("width") and img.get("height")):
                 problems.append((rel, f"img missing width/height {img.get('src')}"))
-            src = img.get("src", "")
+            src = img.get("src", "").split("?")[0]
             if not (src.endswith(".webp") or src.startswith("/img/brand/") and src.endswith(".svg")):
                 problems.append((rel, f"img not WebP (or brand SVG) {src}"))
             imgf = PUB / src.lstrip("/")

@@ -234,7 +234,7 @@ def state_page(ab):
     tips_h = pick(ab, [f"Tips for {short} homeowners", f"Tips for property owners in {short}", f"Practical tips for {short} homes"], "t")
     cta1 = pick(ab, [f"Water inside a {short} home or business? Call DryRestorians {{{{availability}}}}.",
                      f"Need water out fast in {short}? Call DryRestorians at {{{{phone}}}}."], "cta")
-    cta2 = f"Call DryRestorians for water damage help anywhere in {short}: {{{{phone}}}}."
+    cta2 = f"Call us for water damage help anywhere in {short}: {{{{phone}}}}."
     areas_h = f"Areas served in {short}" if ab != "DC" else "Neighborhoods served in Washington, DC"
     nb = [link(n, the(n)) for n in m["neighbors"]]
     nb_line = pick(ab, [f" Calls from neighboring {join_list(nb)} are covered too.",
@@ -246,7 +246,7 @@ def state_page(ab):
         import metros as _M
         mm = _M.metros_in_state(ab)
         metro_line = (" Local pages: " + join_list([_M.mlink(x) for x in mm]) + ".") if mm else ""
-        areas_p = (f"DryRestorians handles water damage calls across {name}. The largest communities are "
+        areas_p = (f"We handle water damage calls across {name}. The largest communities are "
                    f"{join_list(cities)}. " + c.get("areas", "") + metro_line + nb_line)
     body = f"""<p class="quick"><strong>Quick answer:</strong> {quick_answer(ab, c)}</p>
 

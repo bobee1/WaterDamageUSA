@@ -91,7 +91,7 @@ def page(slug):
     quick = S.pick(slug, [f"Water damage restoration in {disp} means fast water removal, structural drying and repairs.",
                           f"In {city}, water damage restoration covers extraction, drying, mold prevention and rebuild work.",
                           f"Water damage restoration in {city} starts with stopping the water, then drying and repair."], "q")
-    quick += f" The main local risks are {c['risk']}. DryRestorians covers all of {m['county']}, including ZIP codes {', '.join(m['zips'][:3])}."
+    quick += f" The main local risks are {c['risk']}. Our crews cover all of {m['county']}, including ZIP codes {', '.join(m['zips'][:3])}."
     doi, doiu = st["doi"]
     ins = S.pick(slug, [f'Home insurance in {city} is regulated by the <a href="{doiu}">{doi}</a>. ',
                         f'The <a href="{doiu}">{doi}</a> oversees insurance for {city} homeowners. '], "i")
@@ -137,7 +137,7 @@ def page(slug):
 
 <h2>Insurance and licensing in {city}</h2>
 <p>{ins}</p>
-{{{{cta:Call DryRestorians for water damage help in {city}: {{{{phone}}}}.}}}}
+{{{{cta:Call us for water damage help in {city}: {{{{phone}}}}.}}}}
 
 {{{{faq}}}}
 

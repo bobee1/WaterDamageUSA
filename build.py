@@ -303,6 +303,15 @@ def sidebar_html(meta, pages_by_path):
 </aside>"""
 
 
+# Images re-made for the DryRestorians rename keep their old file names, and /img/* is cached
+# for a year as immutable, so their URLs carry a version tag to make browsers fetch the new ones.
+ASSET_VER = "2"
+def bust(html):
+    html = re.sub(r'(/img/blog/[\w-]+\.(?:webp|jpg))(?!\?v=)', r'\1?v=' + ASSET_VER, html)
+    for a in ("/img/og-default.jpg", "/img/logo-512.png", "/img/logo-192.png"):
+        html = html.replace(a + '"', a + "?v=" + ASSET_VER + '"').replace(a + " ", a + "?v=" + ASSET_VER + " ")
+    return html
+
 def page_html(meta, pages_by_path, css):
     crumbs, crumb_schema = breadcrumb(meta)
     url = BASE + meta["path"]
@@ -410,7 +419,7 @@ def build():
         else:
             dest = OUT / meta["path"].strip("/") / "index.html" if meta["path"] != "/" else OUT / "index.html"
         dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(page_html(meta, by_path, css))
+        dest.write_text(bust(page_html(meta, by_path, css)))
 
     # sitemap
     urls = []
