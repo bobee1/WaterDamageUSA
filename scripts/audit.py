@@ -65,6 +65,43 @@ class Page(HTMLParser):
 WORDS = {}
 
 
+def seo_targets(problems):
+    """Per-page content targets (owner rule 2026-12-11): length is set page by page from the top-ranking
+    competitors and the related terms the topic needs, not by one fixed range. A page with an "seo" block in its
+    front matter must (1) have at least as many body + FAQ words as the strongest competitor checked and
+    (2) use every listed related term somewhere in its text."""
+    out = []
+    for f in sorted((ROOT / "src" / "pages").rglob("*.html")):
+        m = re.match(r"^---\n(.*?)\n---\n", f.read_text(), re.S)
+        if not m:
+            continue
+        meta = json.loads(m.group(1))
+        seo = meta.get("seo")
+        if not seo:
+            continue
+        built = PUB / meta["path"].strip("/") / "index.html"
+        if not built.exists():
+            continue
+        raw = built.read_text()
+        main = re.search(r'<div class="content[^"]*">(.*?)</div>\s*<aside class="sidebar"', raw, re.S)
+        body = main.group(1) if main else ""
+        cut = body.find("<h2>Related water damage services</h2>")
+        body = body[:cut] if cut > 0 else body
+        body = re.sub(r'<aside class="cta-box".*?</aside>', " ", body, flags=re.S)
+        hero = re.search(r'<section class="(?:hero|post-head).*?</section>', raw, re.S)
+        text = re.sub(r"<[^>]+>", " ", (hero.group(0) if hero else "") + body)
+        words = len(text.split())
+        low = re.sub(r"\s+", " ", text.lower())
+        need = seo.get("competitor_words", 0)
+        if words < need:
+            problems.append((meta["path"], f"body + FAQ {words} words, below top competitor {need} ({seo.get('competitor', '')})"))
+        missing = [t for t in seo.get("terms", []) if t.lower() not in low]
+        if missing:
+            problems.append((meta["path"], f"related terms not covered: {missing}"))
+        out.append((meta["path"], words, need, len(seo.get("terms", [])) - len(missing), len(seo.get("terms", []))))
+    return out
+
+
 def main():
     global photo_use
     photo_use = {}
@@ -143,7 +180,7 @@ def main():
         words = len(re.sub(r"<[^>]+>", " ", (hero.group(0) if hero else "") + (main.group(1) if main else "")).split())
         kind = re.search(r'<meta name="x-page-type" content="(\w+)">', raw)
         kind = kind.group(1) if kind else "other"
-        # service cap raised from 1,700 to 2,800 on 2026-12-11: owner rule that service pages must not be thinner than the top-ranking competitor
+        # Sanity band only. The real length target is per page (seo_targets): competitor depth + related terms.
         limits = {"home": (1200, 1800), "service": (1000, 2800), "hub": (300, 1200), "state": (800, 1400), "post": (1000, 2300), "city": (800, 1400)}
         if kind in limits and not limits[kind][0] <= words <= limits[kind][1]:
             problems.append((rel, f"{kind} page has {words} words (want {limits[kind][0]}-{limits[kind][1]})"))
@@ -177,7 +214,10 @@ def main():
             if len(v) > 1:
                 problems.append((", ".join(v), f"duplicate {label}"))
 
+    targets = seo_targets(problems)
     print(f"Audited {len(files)} pages")
+    for path, w, need, hit, total in targets:
+        print(f"  target   {path}: {w} words (competitor {need}), terms {hit}/{total}")
     for r, (k, w) in sorted(WORDS.items()):
         if k in ("home", "service", "hub", "state", "post", "city"):
             print(f"  words {w:5d}  {k:8s} {r}")

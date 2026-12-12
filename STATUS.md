@@ -22,7 +22,8 @@ Last updated: 2026-12-11
 - Each page: quick answer, decision tables, step lists, process, prevention, insurance and local notes, 7 FAQs, Service + FAQPage schema, 3–4 checked sources (EPA, CDC, FEMA, DOE, Triple-I), related services, guides and state links. Reading grade 6.0–6.9.
 - Photos: 7 new Pexels photos (WebP 1400 + 800); 3 first picks were already on city pages under other names, so the look-alike check caught them and they were swapped.
 - Linking: new services added to services.json (footer, sidebar, hub grid, schema catalog) and the services hub table; in-text links from 10 service pages and 9 guides; 189 city/state problem rows repointed to the matching new page.
-- Checks: audit 0 issues (244 pages; service cap raised to 2,800 words per owner rule); site audit clean; readability pass; uniqueness pass; Lighthouse 99–100 mobile and 100 desktop on all 5; no overflow at 4 widths on 243 pages.
+- Length rule (owner, register #98): word count is set per page from its related terms and the top competitors' word counts. Each page's `seo` front-matter block holds the primary keyword, competitor URL and word count, and related terms; the audit checks body + FAQ ≥ competitor and every term present.
+- Checks: audit 0 issues (244 pages); site audit clean; readability pass; uniqueness pass; Lighthouse 99–100 mobile and 100 desktop on all 5; no overflow at 4 widths on 243 pages.
 - Semrush API account is disabled (owner to contact Semrush); competitor depth was checked with web search.
 - Next: Build 8 Part 2 (next 5: contents restoration & pack-out, odor removal, fire sprinkler water damage, special property types hub, insurance & claims).
 
