@@ -356,6 +356,7 @@ def page_html(meta, pages_by_path, css):
 <style>{css}</style>
 <script type="application/ld+json">{tokens(schema_graph(meta, crumb_schema))}</script>
 <script src="/js/site.js" defer></script>
+<script src="/js/ga.js" data-ga="{SITE['ga4_id']}" data-host="{SITE['ga4_host']}" defer></script>
 </head>
 <body class="{meta.get('body_class', '')}">
 <a class="skip" href="#main">Skip to content</a>

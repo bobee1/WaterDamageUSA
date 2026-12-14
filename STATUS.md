@@ -16,6 +16,11 @@ Last updated: 2026-12-11
 - Plan approved: one national brand, state → metro → city structure, all 50 states + DC, one toll-free number, Cloudflare free plan.
 - Owner decisions: brand DryFlare; own-business call routing; 24/7; 10+ years in business; legal owner Anjam Javed; toll-free 1-800-555-0199; email added after the domain is bought.
 
+## Update 2026-12-14 — Search engines and analytics
+- Owner: Google Search Console verified, sitemap submitted, 243 pages discovered; site added to Bing Webmaster Tools.
+- GA4 measurement ID G-Y1KJ1JGXR1 (in `src/site.json` as `ga4_id`) on every page through `/js/ga.js`. It runs only on dryrestorians.us (not pages.dev or local tests) and loads Google's script after the page finishes loading. Lead events: `click_to_call` (any tel: link) and `generate_lead` (contact form sent, from site.js).
+- CSP allows www.googletagmanager.com, *.google-analytics.com, *.analytics.google.com. Privacy policy now discloses Google Analytics cookies, data collected and the opt-out (effective December 14, 2026).
+
 ## Current — Build 8 Part 1: 5 service pages (done)
 - Owner: Build 8 split into batches of 5. Live: /services/emergency-water-damage/ (emergency water damage services, 880/mo), /services/water-leak-detection/ (water leak detection, 14,800), /services/appliance-leak-water-damage/ (appliance leak water damage cleanup), /services/basement-flooding/ (flooded basement 14,800 / basement flooding 12,100), /services/hvac-water-damage/ (HVAC / AC drain line leak water damage, 320).
 - Depth vs top-ranking competitors (body + FAQ): emergency 2,080 vs Paul Davis ~1,500; leak detection ~2,360 vs PuroClean ~2,300; appliance 1,681 vs ServiceMaster ~950; basement 1,772 vs SERVPRO ~300; HVAC ~1,470 vs Restoration 1 ~650. Hubs stay summary-level where future sub-service pages will own a term (e.g. slab leak detection, AC leaking water).
@@ -41,7 +46,7 @@ Last updated: 2026-12-11
 - Search: every page except the 404 sends `index,follow`; robots.txt allows all and points to the dryrestorians.us sitemap. Only the `*.pages.dev` copy keeps `X-Robots-Tag: noindex`, so Google indexes one copy (dryrestorians.us), not two.
 - The longer name pushed 7 titles/descriptions over limits; all shortened. Header logo widened to 240×40; fits at 360 px next to the Menu button.
 - Checks: audit 0 issues (239 pages); uniqueness pass; no "DryFlare" left in the built site.
-- On hold (owner): real phone number (placeholder 1-800-555-0199 stays for now), business email + Resend key, Search Console + GA4.
+- On hold (owner): real phone number (placeholder 1-800-555-0199 stays for now), business email + Resend key.
 - Research for the next phase: Semrush keyword tree (353 nodes) and Census list of 8,521 places with 5,000+ people.
 - Coverage plan (register #89–91): every keyword-tree node gets its own page (~343 new); any search counts as demand, even a Semrush 0; near-duplicates are separated by content clusters, each page owning one distinct primary keyword. Scope (register #92): water damage only; HVAC only where water damage is involved (16 service pages + ~8 prevention guides; no HVAC repair pages).
 - Page plan (register #93, `research/11-page-plan.csv`): 121 new service pages + 143 new guides = 264 new pages over Builds 8–18; 65 out-of-scope nodes get no page. Build 8 runs in batches of 5 (owner).
