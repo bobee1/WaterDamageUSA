@@ -6,6 +6,7 @@ wraps each page in the shared layout, and writes the finished site to public/.
 Run: python3 build.py
 """
 import html
+import hashlib
 import json
 import re
 import shutil
@@ -360,8 +361,8 @@ def page_html(meta, pages_by_path, css):
 <link rel="manifest" href="/site.webmanifest">
 <style>{css}</style>
 <script type="application/ld+json">{tokens(schema_graph(meta, crumb_schema))}</script>
-<script src="/js/site.js" defer></script>
-<script src="/js/ga.js" data-ga="{SITE['ga4_id']}" data-host="{SITE['ga4_host']}" defer></script>
+<script src="/js/site.js?v={JSV["site.js"]}" defer></script>
+<script src="/js/ga.js?v={JSV["ga.js"]}" data-ga="{SITE['ga4_id']}" data-host="{SITE['ga4_host']}" defer></script>
 </head>
 <body class="{meta.get('body_class', '')}">
 <a class="skip" href="#main">Skip to content</a>
@@ -424,6 +425,9 @@ def llms_txt(pages):
             f"- [Sitemap]({BASE}/sitemap.xml)\n- [Privacy policy]({BASE}/privacy-policy/)\n- [Terms]({BASE}/terms/)\n")
 
 
+JSV = {}
+
+
 def minify_js():
     """Minify every JS file copied into public/js with esbuild (npm i installs it)."""
     import subprocess
@@ -433,6 +437,8 @@ def minify_js():
     for f in sorted((OUT / "js").glob("*.js")):
         subprocess.run([str(esb), str(f), "--minify", "--target=es2017", "--log-level=warning",
                         "--outfile=" + str(f), "--allow-overwrite"], check=True)
+        # content hash for cache-busting: a changed file gets a new URL
+        JSV[f.name] = hashlib.sha256(f.read_bytes()).hexdigest()[:8]
 
 
 def build():

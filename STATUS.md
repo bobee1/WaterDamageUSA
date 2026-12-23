@@ -20,12 +20,13 @@ Last updated: 2026-12-23
 - Semrush project "DryRestorians" (ID 32476991) set up through the MCP connector (SewerRoster project deleted at the owner's request to free a slot). Site Audit: mobile crawler, 500-page limit, manual schedule.
 - First crawl (Dec 23): 247 pages, Site Health 95%, AI Search Health 89%. 217 errors, 501 warnings, 236 notices. 0 blocked pages; crawl depth 0–2.
 - Error — 217 invalid structured data items: the LocalBusiness (HomeAndConstructionBusiness) node had no `address`, which that type requires. The business has no storefront, so the node was removed rather than given an address. Its phone (contactPoint, 24/7), description and offer catalog now sit on the Organization node; Service `provider` points to the Organization.
-- Warning — 486 unminified JS files (site.js and ga.js on every page). CSS was already minified. `build.py` now minifies `public/js/*.js` with esbuild (`npm i` once; `node_modules/` is ignored). JS is 34% smaller; menu and form tested in Chrome.
+- Warning — 486 unminified JS files (site.js and ga.js on every page). CSS was already minified. `build.py` now minifies `public/js/*.js` with esbuild (`npm i` once; `node_modules/` is ignored). JS is 34% smaller; menu and form tested in Chrome. Script URLs now carry a content hash (`/js/site.js?v=…`), so a changed file gets a new URL and no browser or crawler keeps the old copy.
 - Warning — 15 broken external links (6 URLs), each replaced with a checked page: CDC floods toolkit → CDC "Reentering your flooded home" (sewage guide; also HVAC page, replacing CDC appliances PSA); AOL canal article → City of Cape Coral history (canal figure now "more than 400 miles", matching the source); Ann Arbor news article → City of Ann Arbor offset-mitigation PDF (1998/2000 backups, FDD program 2001–2012); TDI home page (500 to crawlers) → TDI homeowners complaint page; TDLR mold page → TDLR mold FAQ.
 - Notice — llms.txt missing: build now writes `/llms.txt` (services, guides, key pages) from live page data.
 - Notice — 234 external links returned 403: FEMA and state agency sites block crawler bots; the pages load for visitors. No change.
 - Notice — www.dryrestorians.us has no HSTS: the www → apex redirect runs in Cloudflare before Pages headers. Owner: Cloudflare → SSL/TLS → Edge Certificates → enable HSTS (include subdomains).
-- Checks: audit 0 issues, site audit clean, readability pass; Semrush re-crawl run after deploy.
+- Checks: audit 0 issues, site audit clean, readability pass.
+- Re-crawl after deploy: Site Health 95% → 98%, AI Search Health 89% → 100%, errors 217 → 0, broken pages 1 → 0. Still listed: unminified JS (Semrush reused its first check of the same JS URLs, now fixed with versioned URLs); 10 broken links, all to the TDI complaint page, which returns 500 only to crawlers (loads for visitors, like TDI's home page); 235 external 403s; HSTS on www.
 
 ## Update 2026-12-14 — Search engines and analytics
 - Owner: Google Search Console verified, sitemap submitted, 243 pages discovered; site added to Bing Webmaster Tools.
