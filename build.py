@@ -222,7 +222,7 @@ def schema_graph(meta, crumb_schema):
         sv = meta["service"]
         graph.append({"@type": "Service", "@id": BASE + meta["path"] + "#service", "name": sv["name"],
                       "serviceType": sv.get("serviceType", sv["name"]), "description": meta["description"],
-                      "provider": {"@id": BASE + "/#business"}, "url": BASE + meta["path"],
+                      "provider": {"@id": org_id}, "url": BASE + meta["path"],
                       "areaServed": sv.get("areaServed", {"@type": "Country", "name": "United States"}),
                       "availableChannel": {"@type": "ServiceChannel", "servicePhone": {"@type": "ContactPoint",
                           "telephone": SITE["phone_e164"], "contactType": "customer service", "areaServed": "US"}}})
@@ -232,14 +232,19 @@ def schema_graph(meta, crumb_schema):
             {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": strip_tags(f["a"])}}
             for f in meta["faq"]]})
     if meta.get("home") or meta.get("service"):
-        graph.append({"@type": "HomeAndConstructionBusiness", "@id": BASE + "/#business", "name": SITE["brand"],
-                      "url": BASE + "/", "telephone": SITE["phone_e164"], "image": BASE + "/img/logo-512.png",
-                      "description": "Water damage restoration company taking calls 24/7 from homes and businesses across the United States.",
-                      "parentOrganization": {"@id": org_id},
-                      "areaServed": {"@type": "Country", "name": "United States", "sameAs": "https://en.wikipedia.org/wiki/United_States"},
-                      "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Water damage services", "itemListElement": [
-                          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": x["name"], "url": f"{BASE}/services/{x['slug']}/"}}
-                          for x in SERVICES]}})
+        # No physical storefront, so no LocalBusiness type (it requires a street address).
+        # The phone, description and offer catalog live on the Organization node instead.
+        graph[0].update({
+            "description": "Water damage restoration company taking calls 24/7 from homes and businesses across the United States.",
+            "image": BASE + "/img/logo-512.png",
+            "contactPoint": {"@type": "ContactPoint", "telephone": SITE["phone_e164"],
+                             "contactType": "customer service", "areaServed": "US", "availableLanguage": "en",
+                             "hoursAvailable": {"@type": "OpeningHoursSpecification",
+                                 "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+                                 "opens": "00:00", "closes": "23:59"}},
+            "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Water damage services", "itemListElement": [
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": x["name"], "url": f"{BASE}/services/{x['slug']}/"}}
+                for x in SERVICES]}})
     if meta.get("hero"):
         page["primaryImageOfPage"] = {"@type": "ImageObject", "url": BASE + meta["hero"]["src"]}
     if crumb_schema:
@@ -393,10 +398,48 @@ def minify_css(css: str) -> str:
     return css.replace(";}", "}").strip()
 
 
+def llms_txt(pages):
+    """Plain-Markdown site guide for AI crawlers (llmstxt.org format), built from live page data."""
+    def desc(m):
+        d = re.sub(r"\s*(Call\s+)?\d[\d-]{9,}\.?$", "", m["description"]).strip()
+        return d.rstrip(".") + "."
+    def items(sel):
+        rows = sorted((m for m in pages if sel(m) and not m.get("noindex")), key=lambda m: m["path"])
+        return "\n".join(f"- [{m.get('h1', m['title'])}]({BASE}{m['path']}): {desc(m)}" for m in rows)
+    states_n = sum(1 for m in pages if re.fullmatch(r"/locations/[^/]+/", m["path"]))
+    cities_n = sum(1 for m in pages if re.fullmatch(r"/locations/[^/]+/[^/]+/", m["path"]))
+    return (f"# {SITE['brand']}\n\n"
+            f"> {SITE['brand']} is a water damage restoration company that takes calls 24/7 from homes and businesses "
+            "across the United States and gets a local restoration crew started: water extraction, drying, mold, sewage "
+            "and flood cleanup, and repairs.\n\n"
+            f"Coverage: {states_n} state pages and {cities_n} city pages under {BASE}/locations/. "
+            f"Every guide lists its sources and is reviewed under the editorial policy at {BASE}/editorial-policy/.\n\n"
+            "## Services\n\n" + items(lambda m: m["path"].startswith("/services/") and m["path"] != "/services/") + "\n\n"
+            "## Guides\n\n" + items(lambda m: m.get("type") == "post") + "\n\n"
+            "## Key pages\n\n"
+            f"- [All services]({BASE}/services/)\n- [Service areas]({BASE}/locations/)\n- [Guides]({BASE}/blog/)\n"
+            f"- [Glossary]({BASE}/glossary/)\n- [About]({BASE}/about/)\n- [Editorial policy]({BASE}/editorial-policy/)\n"
+            f"- [Contact]({BASE}/contact/)\n\n"
+            "## Optional\n\n"
+            f"- [Sitemap]({BASE}/sitemap.xml)\n- [Privacy policy]({BASE}/privacy-policy/)\n- [Terms]({BASE}/terms/)\n")
+
+
+def minify_js():
+    """Minify every JS file copied into public/js with esbuild (npm i installs it)."""
+    import subprocess
+    esb = ROOT / "node_modules" / ".bin" / "esbuild"
+    if not esb.exists():
+        raise SystemExit("esbuild missing: run `npm i` in the repo root before building")
+    for f in sorted((OUT / "js").glob("*.js")):
+        subprocess.run([str(esb), str(f), "--minify", "--target=es2017", "--log-level=warning",
+                        "--outfile=" + str(f), "--allow-overwrite"], check=True)
+
+
 def build():
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(SRC / "static", OUT)
+    minify_js()
     css = minify_css((SRC / "css" / "site.css").read_text())
 
     pages = [read_page(p) for p in sorted((SRC / "pages").rglob("*.html"))]
@@ -433,6 +476,7 @@ def build():
                                      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "\n".join(urls) + "\n</urlset>\n")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {BASE}/sitemap.xml\n")
+    (OUT / "llms.txt").write_text(llms_txt(pages))
     print(f"Built {len(pages)} pages into {OUT}")
     return pages
 

@@ -3,7 +3,7 @@
 Nationwide water damage restoration site. Brand **DryRestorians**, domain **dryrestorians.us** (live since 2026-12-11). Earlier names: DryBeacon, DryFlare.
 Plan: "Nationwide Water Damage Local Services Site — Build Plan" (Claude doc). Rules: "Local Service Site SEO Criteria & AI Prompt" and "Blog Post Criteria & SEO Writing Prompt".
 
-Last updated: 2026-12-11
+Last updated: 2026-12-23
 
 ## Previous
 - Build 5 — Guides hub, 10 guides (1,230–1,642 words, FK 5.0–7.2), 55-term glossary with auto-links, branded featured images, helpful guides on service pages.
@@ -15,6 +15,17 @@ Last updated: 2026-12-11
 - Build 3 — Home page, services hub and 10 service pages (1,040–1,343 words each); FAQ, Service and business schema; audit 0 issues; reading grade 5.7–8.2; responsive clean. Guide cards and glossary links wait for Build 5.
 - Plan approved: one national brand, state → metro → city structure, all 50 states + DC, one toll-free number, Cloudflare free plan.
 - Owner decisions: brand DryFlare; own-business call routing; 24/7; 10+ years in business; legal owner Anjam Javed; toll-free 1-800-555-0199; email added after the domain is bought.
+
+## Update 2026-12-23 — Semrush Site Audit (MCP) and fixes
+- Semrush project "DryRestorians" (ID 32476991) set up through the MCP connector (SewerRoster project deleted at the owner's request to free a slot). Site Audit: mobile crawler, 500-page limit, manual schedule.
+- First crawl (Dec 23): 247 pages, Site Health 95%, AI Search Health 89%. 217 errors, 501 warnings, 236 notices. 0 blocked pages; crawl depth 0–2.
+- Error — 217 invalid structured data items: the LocalBusiness (HomeAndConstructionBusiness) node had no `address`, which that type requires. The business has no storefront, so the node was removed rather than given an address. Its phone (contactPoint, 24/7), description and offer catalog now sit on the Organization node; Service `provider` points to the Organization.
+- Warning — 486 unminified JS files (site.js and ga.js on every page). CSS was already minified. `build.py` now minifies `public/js/*.js` with esbuild (`npm i` once; `node_modules/` is ignored). JS is 34% smaller; menu and form tested in Chrome.
+- Warning — 15 broken external links (6 URLs), each replaced with a checked page: CDC floods toolkit → CDC "Reentering your flooded home" (sewage guide; also HVAC page, replacing CDC appliances PSA); AOL canal article → City of Cape Coral history (canal figure now "more than 400 miles", matching the source); Ann Arbor news article → City of Ann Arbor offset-mitigation PDF (1998/2000 backups, FDD program 2001–2012); TDI home page (500 to crawlers) → TDI homeowners complaint page; TDLR mold page → TDLR mold FAQ.
+- Notice — llms.txt missing: build now writes `/llms.txt` (services, guides, key pages) from live page data.
+- Notice — 234 external links returned 403: FEMA and state agency sites block crawler bots; the pages load for visitors. No change.
+- Notice — www.dryrestorians.us has no HSTS: the www → apex redirect runs in Cloudflare before Pages headers. Owner: Cloudflare → SSL/TLS → Edge Certificates → enable HSTS (include subdomains).
+- Checks: audit 0 issues, site audit clean, readability pass; Semrush re-crawl run after deploy.
 
 ## Update 2026-12-14 — Search engines and analytics
 - Owner: Google Search Console verified, sitemap submitted, 243 pages discovered; site added to Bing Webmaster Tools.
@@ -130,11 +141,13 @@ Last updated: 2026-12-11
 ## Open items
 - **Phone number:** 1-800-555-0199 is in the 555-01xx range reserved for fiction and cannot receive calls. Replace `phone_display` / `phone_e164` in `src/site.json` (owner will supply).
 - **Email:** add to `src/site.json` once the owner sets up a dryrestorians.us mailbox.
+- **HSTS on www:** enable HSTS in Cloudflare (SSL/TLS → Edge Certificates) so www.dryrestorians.us sends it too.
 - **Resend env vars** for the contact form: `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`.
 
 ## How to build
 ```
-python3 build.py          # writes public/
+npm i                     # once: installs esbuild for JS minifying
+python3 build.py          # writes public/ (incl. llms.txt, minified JS)
 python3 scripts/audit.py  # must print "PASS: 0 issues"
 python3 scripts/readability.py   # reading grade <= 9, no repeated paragraphs
 python3 scripts/uniqueness.py    # state pages >= 60% unique
