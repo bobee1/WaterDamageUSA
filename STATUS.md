@@ -26,7 +26,8 @@ Last updated: 2026-12-23
 - Notice — 234 external links returned 403: FEMA and state agency sites block crawler bots; the pages load for visitors. No change.
 - Notice — www.dryrestorians.us has no HSTS: the www → apex redirect runs in Cloudflare before Pages headers. Owner: Cloudflare → SSL/TLS → Edge Certificates → enable HSTS (include subdomains).
 - Checks: audit 0 issues, site audit clean, readability pass.
-- Re-crawl after deploy: Site Health 95% → 98%, AI Search Health 89% → 100%, errors 217 → 0, broken pages 1 → 0. Still listed: unminified JS (Semrush reused its first check of the same JS URLs, now fixed with versioned URLs); 10 broken links, all to the TDI complaint page, which returns 500 only to crawlers (loads for visitors, like TDI's home page); 235 external 403s; HSTS on www.
+- Final crawl (after versioned JS URLs): **Site Health 100%, AI Search Health 100%, 0 errors, 0 warnings, 0 broken pages.** Left: 2 notices — 239 external 403s (FEMA and state sites block bots) and HSTS on www (owner, Cloudflare).
+- Second crawl: Site Health 95% → 98%, AI Search Health 89% → 100%, errors 217 → 0, broken pages 1 → 0. Still listed: unminified JS (Semrush reused its first check of the same JS URLs, now fixed with versioned URLs); 10 broken links, all to the TDI complaint page, which returns 500 only to crawlers (loads for visitors, like TDI's home page); 235 external 403s; HSTS on www.
 
 ## Update 2026-12-14 — Search engines and analytics
 - Owner: Google Search Console verified, sitemap submitted, 243 pages discovered; site added to Bing Webmaster Tools.
