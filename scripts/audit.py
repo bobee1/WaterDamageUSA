@@ -181,7 +181,7 @@ def main():
         kind = re.search(r'<meta name="x-page-type" content="(\w+)">', raw)
         kind = kind.group(1) if kind else "other"
         # Sanity band only. The real length target is per page (seo_targets): competitor depth + related terms.
-        limits = {"home": (1200, 1800), "service": (1000, 2800), "hub": (300, 1200), "state": (800, 1400), "post": (1000, 2300), "city": (800, 1400)}
+        limits = {"home": (1200, 2600), "service": (1000, 2800), "hub": (300, 1200), "state": (800, 1400), "post": (1000, 2300), "city": (800, 1400)}
         if kind in limits and not limits[kind][0] <= words <= limits[kind][1]:
             problems.append((rel, f"{kind} page has {words} words (want {limits[kind][0]}-{limits[kind][1]})"))
         WORDS[rel] = (kind, words)

@@ -105,6 +105,7 @@ A dated log of every step. Newest entries at the bottom of each build. Status: D
 | 100 | 2026-12-23 | Audit | Semrush Site Audit via MCP (project 32476991, mobile, 247 pages): Health 95%. Fixed: 217 invalid LocalBusiness items (no address; type removed, phone/offers moved to Organization, Service provider → Organization); 486 unminified JS (esbuild in build); 15 broken external links (6 sources replaced with checked pages; Cape Coral canal figure aligned to city source); llms.txt added. Not changed: 234 external 403s (gov sites block bots) | Done | Final crawl: Health 100%, AI Search Health 100%, 0 errors, 0 warnings. JS URLs now versioned by content hash. TDI link kept (500 to bots only). Owner: enable HSTS on www in Cloudflare |
 | 101 | 2026-12-31 | 8.2 | Page 1 of 5: /services/contents-restoration/ (#265, "contents restoration" 590/mo KD 14). 1,825 words vs competitor 850, terms 16/16, 5 checked sources, 2 new Pexels photos (7203848, 7203964), linked from 6 service pages, 2 guides, hub table and services list. Built one page at a time without Semrush (owner) | Done | Next: page 2, odor removal (#276) |
 | 102 | 2026-12-31 | 8.2 | Page 2 of 5: /services/water-damage-odor-removal/ (#276, "water damage smell" 50/mo KD 2), hub of the odor cluster. 1,984 words vs competitor 800, terms 21/21, 5 checked sources (EPA x3, OSHA, PHMSA), 2 new Pexels photos (4114712, 12081797), linked from 7 service pages, 2 guides, hub table and services list | Done | Next: page 3, fire sprinkler water damage (#299) |
+| 103 | 2026-12-31 | 8.2 | Page 3 of 5: /services/fire-sprinkler-water-damage/ (#299, "fire sprinkler water damage" 50/mo KD 4), hub of the sprinkler cluster. 1,970 words vs competitor 1,200, terms 21/21, 5 checked sources, 2 new Pexels photos (12045663, 41519141), linked from emergency, commercial, ceiling, condo guide, hub table and services list. Audit home sanity band widened to 2,600 (grid of all service cards) | Done | Next: page 4, special property types hub (#315) |
 | 91 | 2026-12-11 | Rule | Owner rule: near-duplicate terms are handled in content clusters (service hub → sub-service → micro-service), not merged. Each page owns one distinct primary keyword and angle; related terms link to it rather than target it | Standing | |
 
 ## Image register
@@ -133,6 +134,8 @@ A dated log of every step. Newest entries at the bottom of each build. Status: D
 | labeling-packed-moving-boxes(.webp, -800) | Pexels photo 7203964 | Contents restoration (inventory) |
 | man-holding-nose-at-bad-smell-indoors(.webp, -800) | Pexels photo 4114712 | Water damage odor removal (hero) |
 | blistered-peeling-paint-on-damp-wall(.webp, -800) | Pexels photo 12081797 | Water damage odor removal (hidden moisture) |
+| fire-sprinkler-riser-control-valve-gauges(.webp, -800) | Pexels photo 12045663 | Fire sprinkler water damage (hero) |
+| red-fire-sprinkler-alarm-bell-on-wall(.webp, -800) | Pexels photo 41519141 | Fire sprinkler water damage (alarm bell) |
 | img/p/*.webp (230 files) | Pexels; IDs in each file name and in `src/photos.json` | One photo per state/city page, never reused; 104 held for future city pages |
 
 Pexels license: free to use, no attribution required. Credits are not shown on the site.

@@ -34,7 +34,7 @@ Last updated: 2026-12-31
 - GA4 measurement ID G-Y1KJ1JGXR1 (in `src/site.json` as `ga4_id`) on every page through `/js/ga.js`. It runs only on dryrestorians.us (not pages.dev or local tests) and loads Google's script after the page finishes loading. Lead events: `click_to_call` (any tel: link) and `generate_lead` (contact form sent, from site.js).
 - CSP allows www.googletagmanager.com, *.google-analytics.com, *.analytics.google.com. Privacy policy now discloses Google Analytics cookies, data collected and the opt-out (effective December 14, 2026).
 
-## Current — Build 8 Part 2: 5 pages, one at a time (2 of 5 done)
+## Current — Build 8 Part 2: 5 pages, one at a time (3 of 5 done)
 - Owner: Part 2 built one page at a time. Semrush not used (owner rule, Dec 25); keyword data comes from the validated page plan, competitor depth and terms from reading the top-ranking pages.
 - **Page 1 — /services/contents-restoration/** (plan #265, primary keyword "contents restoration", 590/mo, KD 14%). 1,825 words body + FAQ vs SERVPRO's pack-out page ~850 (ServiceMaster ~350); 16/16 related terms (pack-out, inventory, salvageable, climate-controlled storage, furniture, textiles, electronics, documents, photos, freeze-drying, deodorizing, pack-back, adjuster, personal property coverage, replacement cost). Item-by-item table, pack-out vs clean-in-place table, 6-step pack-out process, first steps, claims checklist, business section, local note, 7 FAQs, Service + FAQPage schema.
 - Sources (each checked): County of San Mateo DEM (pack-out procedures), FEMA family treasures fact sheet, EPA mold guide Table 1, EPA flooded home, NAIC homeowners claim guide; linked in the text where used.
@@ -46,7 +46,13 @@ Last updated: 2026-12-31
 - Photos: Pexels 4114712 (hero, 4:3 crop) and 12081797 (blistered paint), WebP 1400 + 800; look-alike check clean (closest 18).
 - Linking: services.json and hub table (new row; the mold row stays for visible mold); in-text links from basement, sewage, emergency, mitigation, contents, HVAC pages and the mold and dehumidifier guides. No city/state problem rows mention odors.
 - Checks: audit 0 issues (246 pages), FK 5.6, uniqueness pass, Lighthouse 100 x4 mobile and desktop, no overflow at 4 widths.
-- Next: page 3 — fire sprinkler water damage (plan #299, "fire sprinkler water damage").
+- **Page 3 — /services/fire-sprinkler-water-damage/** (plan #299, primary keyword "fire sprinkler water damage", 50/mo, KD 4%). Hub for the sprinkler cluster: sub-pages own "fire sprinkler leaking" (Build 11), "frozen fire sprinkler pipes", "fire and water damage restoration" (Build 9), "water damage after fire" and "how to shut off fire sprinkler system", so those stay brief. 1,970 words body + FAQ vs SERVPRO's sprinkler page ~1,200 (ServiceMaster by Zaba ~700); 21/21 terms. First steps, how heads open, system types table (wet, dry, pre-action, deluge), accidental-discharge causes, why sprinkler water is dirty (Category 2), 8-step cleanup, homes/condos/commercial, insurance checklist, prevention, local note, 7 FAQs.
+- Sources (each checked): Frederick County MD Fire & Rescue (10–26 gpm, single head, hoses 10x), Kansas State Fire Marshal, University of Michigan EHS (fire protection water = Category 2), Adjusters International (commercial coverage, protective safeguards), EPA Table 1.
+- Photos: Pexels 12045663 (hero, sprinkler riser and control valve, 4:3 crop) and 41519141 (sprinkler alarm bell); look-alike check clean (closest 18).
+- Linking: services.json and hub table; links from the emergency and commercial pages, a new cause row in the ceiling table and a new row in the condo insurance table.
+- Audit change: home page sanity band 1,200–1,800 → 1,200–2,600 words. The home grid lists every service card (19 now), so it grows with the catalog; per-page targets (#98) still apply.
+- Checks: audit 0 issues (247 pages), FK 7.1, uniqueness pass, Lighthouse 100 x4 mobile and desktop, no overflow at 4 widths (also on the ceiling, condo and services hub pages that changed).
+- Next: page 4 — special property types hub (plan #315, "water damage in condos, apartments and mobile homes").
 
 ## Previous — Build 8 Part 1: 5 service pages (done)
 - Owner: Build 8 split into batches of 5. Live: /services/emergency-water-damage/ (emergency water damage services, 880/mo), /services/water-leak-detection/ (water leak detection, 14,800), /services/appliance-leak-water-damage/ (appliance leak water damage cleanup), /services/basement-flooding/ (flooded basement 14,800 / basement flooding 12,100), /services/hvac-water-damage/ (HVAC / AC drain line leak water damage, 320).

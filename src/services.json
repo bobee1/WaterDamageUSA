@@ -60,6 +60,11 @@
   "card": "Cleanup after AC condensate leaks, furnace and boiler leaks and wet ductwork."
  },
  {
+  "slug": "fire-sprinkler-water-damage",
+  "name": "Fire sprinkler water damage",
+  "card": "Fast extraction, cleaning and drying after a sprinkler head goes off, by fire or by accident."
+ },
+ {
   "slug": "sewage-cleanup",
   "name": "Sewage cleanup",
   "card": "Safe removal of sewage backups and toilet overflows, then cleaning and disinfection."
