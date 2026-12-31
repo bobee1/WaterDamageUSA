@@ -30,6 +30,11 @@
   "card": "Inventory, pack-out, cleaning and storage to save furniture, clothes, papers and photos."
  },
  {
+  "slug": "water-damage-odor-removal",
+  "name": "Water damage odor removal",
+  "card": "Find and dry the source of musty, sour or sewer smells, then clean and deodorize."
+ },
+ {
   "slug": "flood-damage-restoration",
   "name": "Flood damage restoration",
   "card": "Cleanup of floodwater, mud and soaked materials after storms and rising water."

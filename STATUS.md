@@ -34,14 +34,19 @@ Last updated: 2026-12-31
 - GA4 measurement ID G-Y1KJ1JGXR1 (in `src/site.json` as `ga4_id`) on every page through `/js/ga.js`. It runs only on dryrestorians.us (not pages.dev or local tests) and loads Google's script after the page finishes loading. Lead events: `click_to_call` (any tel: link) and `generate_lead` (contact form sent, from site.js).
 - CSP allows www.googletagmanager.com, *.google-analytics.com, *.analytics.google.com. Privacy policy now discloses Google Analytics cookies, data collected and the opt-out (effective December 14, 2026).
 
-## Current — Build 8 Part 2: 5 pages, one at a time (1 of 5 done)
+## Current — Build 8 Part 2: 5 pages, one at a time (2 of 5 done)
 - Owner: Part 2 built one page at a time. Semrush not used (owner rule, Dec 25); keyword data comes from the validated page plan, competitor depth and terms from reading the top-ranking pages.
 - **Page 1 — /services/contents-restoration/** (plan #265, primary keyword "contents restoration", 590/mo, KD 14%). 1,825 words body + FAQ vs SERVPRO's pack-out page ~850 (ServiceMaster ~350); 16/16 related terms (pack-out, inventory, salvageable, climate-controlled storage, furniture, textiles, electronics, documents, photos, freeze-drying, deodorizing, pack-back, adjuster, personal property coverage, replacement cost). Item-by-item table, pack-out vs clean-in-place table, 6-step pack-out process, first steps, claims checklist, business section, local note, 7 FAQs, Service + FAQPage schema.
 - Sources (each checked): County of San Mateo DEM (pack-out procedures), FEMA family treasures fact sheet, EPA mold guide Table 1, EPA flooded home, NAIC homeowners claim guide; linked in the text where used.
 - Photos: Pexels 7203848 (hero, wrapping dishes) and 7203964 (labeling boxes), WebP 1400 + 800; look-alike check clean (closest distance 16).
 - Linking: added to services.json (footer, sidebar, hub grid, schema catalog) and the services hub table; in-text links from flood, extraction, commercial, burst pipe and basement pages and the homeowners and renters insurance guides.
 - Checks: audit 0 issues (245 pages), readability FK 7.3, uniqueness pass, Lighthouse 100/100/100/100 mobile and desktop (LCP 1.0 s mobile), no overflow at 360/768/1024/1440.
-- Next: page 2 — odor removal after water damage (plan #276, "water damage smell").
+- **Page 2 — /services/water-damage-odor-removal/** (plan #276, primary keyword "water damage smell", 50/mo, KD 2%). Hub for the odor cluster: sub-pages own "musty smell in house", "wet carpet smell", "sewage smell in house", "odor removal service" (Build 9) and the ozone / hydroxyl / thermal fogging guides, so methods stay summary-level here. 1,984 words body + FAQ vs Steamatic's exact-match page ~800 (Rytech ~380); 21/21 terms. Smell → cause → action table, gas-leak safety section, why smells linger (mVOCs), where odors hide, first steps, 7-step process, ozone caution, DIY vs pro table, timing, insurance, local note, 7 FAQs.
+- Sources (each checked): EPA "What does mold smell like?", EPA ozone generators, OSHA hydrogen sulfide, PHMSA gas emergencies, EPA mold guide Table 1.
+- Photos: Pexels 4114712 (hero, 4:3 crop) and 12081797 (blistered paint), WebP 1400 + 800; look-alike check clean (closest 18).
+- Linking: services.json and hub table (new row; the mold row stays for visible mold); in-text links from basement, sewage, emergency, mitigation, contents, HVAC pages and the mold and dehumidifier guides. No city/state problem rows mention odors.
+- Checks: audit 0 issues (246 pages), FK 5.6, uniqueness pass, Lighthouse 100 x4 mobile and desktop, no overflow at 4 widths.
+- Next: page 3 — fire sprinkler water damage (plan #299, "fire sprinkler water damage").
 
 ## Previous — Build 8 Part 1: 5 service pages (done)
 - Owner: Build 8 split into batches of 5. Live: /services/emergency-water-damage/ (emergency water damage services, 880/mo), /services/water-leak-detection/ (water leak detection, 14,800), /services/appliance-leak-water-damage/ (appliance leak water damage cleanup), /services/basement-flooding/ (flooded basement 14,800 / basement flooding 12,100), /services/hvac-water-damage/ (HVAC / AC drain line leak water damage, 320).
