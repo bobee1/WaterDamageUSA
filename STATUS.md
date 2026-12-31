@@ -3,7 +3,7 @@
 Nationwide water damage restoration site. Brand **DryRestorians**, domain **dryrestorians.us** (live since 2026-12-11). Earlier names: DryBeacon, DryFlare.
 Plan: "Nationwide Water Damage Local Services Site — Build Plan" (Claude doc). Rules: "Local Service Site SEO Criteria & AI Prompt" and "Blog Post Criteria & SEO Writing Prompt".
 
-Last updated: 2026-12-23
+Last updated: 2026-12-31
 
 ## Previous
 - Build 5 — Guides hub, 10 guides (1,230–1,642 words, FK 5.0–7.2), 55-term glossary with auto-links, branded featured images, helpful guides on service pages.
@@ -34,7 +34,16 @@ Last updated: 2026-12-23
 - GA4 measurement ID G-Y1KJ1JGXR1 (in `src/site.json` as `ga4_id`) on every page through `/js/ga.js`. It runs only on dryrestorians.us (not pages.dev or local tests) and loads Google's script after the page finishes loading. Lead events: `click_to_call` (any tel: link) and `generate_lead` (contact form sent, from site.js).
 - CSP allows www.googletagmanager.com, *.google-analytics.com, *.analytics.google.com. Privacy policy now discloses Google Analytics cookies, data collected and the opt-out (effective December 14, 2026).
 
-## Current — Build 8 Part 1: 5 service pages (done)
+## Current — Build 8 Part 2: 5 pages, one at a time (1 of 5 done)
+- Owner: Part 2 built one page at a time. Semrush not used (owner rule, Dec 25); keyword data comes from the validated page plan, competitor depth and terms from reading the top-ranking pages.
+- **Page 1 — /services/contents-restoration/** (plan #265, primary keyword "contents restoration", 590/mo, KD 14%). 1,825 words body + FAQ vs SERVPRO's pack-out page ~850 (ServiceMaster ~350); 16/16 related terms (pack-out, inventory, salvageable, climate-controlled storage, furniture, textiles, electronics, documents, photos, freeze-drying, deodorizing, pack-back, adjuster, personal property coverage, replacement cost). Item-by-item table, pack-out vs clean-in-place table, 6-step pack-out process, first steps, claims checklist, business section, local note, 7 FAQs, Service + FAQPage schema.
+- Sources (each checked): County of San Mateo DEM (pack-out procedures), FEMA family treasures fact sheet, EPA mold guide Table 1, EPA flooded home, NAIC homeowners claim guide; linked in the text where used.
+- Photos: Pexels 7203848 (hero, wrapping dishes) and 7203964 (labeling boxes), WebP 1400 + 800; look-alike check clean (closest distance 16).
+- Linking: added to services.json (footer, sidebar, hub grid, schema catalog) and the services hub table; in-text links from flood, extraction, commercial, burst pipe and basement pages and the homeowners and renters insurance guides.
+- Checks: audit 0 issues (245 pages), readability FK 7.3, uniqueness pass, Lighthouse 100/100/100/100 mobile and desktop (LCP 1.0 s mobile), no overflow at 360/768/1024/1440.
+- Next: page 2 — odor removal after water damage (plan #276, "water damage smell").
+
+## Previous — Build 8 Part 1: 5 service pages (done)
 - Owner: Build 8 split into batches of 5. Live: /services/emergency-water-damage/ (emergency water damage services, 880/mo), /services/water-leak-detection/ (water leak detection, 14,800), /services/appliance-leak-water-damage/ (appliance leak water damage cleanup), /services/basement-flooding/ (flooded basement 14,800 / basement flooding 12,100), /services/hvac-water-damage/ (HVAC / AC drain line leak water damage, 320).
 - Depth vs top-ranking competitors (body + FAQ): emergency 2,080 vs Paul Davis ~1,500; leak detection ~2,360 vs PuroClean ~2,300; appliance 1,681 vs ServiceMaster ~950; basement 1,772 vs SERVPRO ~300; HVAC ~1,470 vs Restoration 1 ~650. Hubs stay summary-level where future sub-service pages will own a term (e.g. slab leak detection, AC leaking water).
 - Each page: quick answer, decision tables, step lists, process, prevention, insurance and local notes, 7 FAQs, Service + FAQPage schema, 3–4 checked sources (EPA, CDC, FEMA, DOE, Triple-I), related services, guides and state links. Reading grade 6.0–6.9.

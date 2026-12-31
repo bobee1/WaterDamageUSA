@@ -263,7 +263,7 @@
 262,HVAC Water Damage & Related Services,Micro-service,Flooded outdoor units,Flooded heat pump,heat pump flooded,Service page,Build 8,heat pump flooded,0,16,
 263,HVAC Water Damage & Related Services,Sub-service,AC drain line maintenance,,ac drain line cleaning,Guide,Build 14,ac drain line cleaning,590,11,
 264,HVAC Water Damage & Related Services,Micro-service,AC drain line maintenance,AC drain line vinegar,vinegar in ac drain line,Guide,Build 15,vinegar in ac drain line,320,15,
-265,Contents Restoration & Pack-Out,Service,,,contents restoration,Service page,Build 8,contents restoration,590,14,
+265,Contents Restoration & Pack-Out,Service,,,contents restoration,Service page,Built 8.2,contents restoration,590,14,/services/contents-restoration/
 266,Contents Restoration & Pack-Out,Sub-service,Pack-out,,pack out services,Service page,Build 10,pack out services,260,5,
 267,Contents Restoration & Pack-Out,Micro-service,Pack-out,Contents storage,contents storage water damage,Service page,Build 12,contents storage water damage,0,,
 268,Contents Restoration & Pack-Out,Sub-service,Contents cleaning,,water damaged furniture,Service page,Build 10,water damaged furniture,320,12,

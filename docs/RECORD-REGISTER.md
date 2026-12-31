@@ -103,6 +103,7 @@ A dated log of every step. Newest entries at the bottom of each build. Status: D
 | 98 | 2026-12-11 | Rule | Owner rule: word count is set per page from the related (semantic) terms the topic needs and the top competitors' word counts, so it differs page to page. Each page carries an `seo` block (primary keyword, competitor checked, competitor words, related terms); audit fails if body + FAQ is below the competitor or a term is missing. Fixed ranges are now only a sanity band | Standing | Applied to the 5 Build 8.1 pages: all above competitor, terms 14/14–15/15 |
 | 99 | 2026-12-14 | Launch | Owner: GSC verified, sitemap submitted (243 pages discovered), Bing Webmaster added. GA4 (G-Y1KJ1JGXR1) on every page via /js/ga.js: runs only on dryrestorians.us, loads after page load; events click_to_call (tel: links) and generate_lead (form sent). CSP opened for googletagmanager / google-analytics; privacy policy updated (effective Dec 14, 2026) | Done | Mark click_to_call and generate_lead as key events in GA4 |
 | 100 | 2026-12-23 | Audit | Semrush Site Audit via MCP (project 32476991, mobile, 247 pages): Health 95%. Fixed: 217 invalid LocalBusiness items (no address; type removed, phone/offers moved to Organization, Service provider → Organization); 486 unminified JS (esbuild in build); 15 broken external links (6 sources replaced with checked pages; Cape Coral canal figure aligned to city source); llms.txt added. Not changed: 234 external 403s (gov sites block bots) | Done | Final crawl: Health 100%, AI Search Health 100%, 0 errors, 0 warnings. JS URLs now versioned by content hash. TDI link kept (500 to bots only). Owner: enable HSTS on www in Cloudflare |
+| 101 | 2026-12-31 | 8.2 | Page 1 of 5: /services/contents-restoration/ (#265, "contents restoration" 590/mo KD 14). 1,825 words vs competitor 850, terms 16/16, 5 checked sources, 2 new Pexels photos (7203848, 7203964), linked from 6 service pages, 2 guides, hub table and services list. Built one page at a time without Semrush (owner) | Done | Next: page 2, odor removal (#276) |
 | 91 | 2026-12-11 | Rule | Owner rule: near-duplicate terms are handled in content clusters (service hub → sub-service → micro-service), not merged. Each page owns one distinct primary keyword and angle; related terms link to it rather than target it | Standing | |
 
 ## Image register
@@ -127,6 +128,8 @@ A dated log of every step. Newest entries at the bottom of each build. Status: D
 | unfinished-basement-concrete-floor-stairs(.webp, -800) | Pexels photo 40440109 | Flooded basement & crawl space |
 | basement-furnace-ductwork-water-heater(.webp, -800) | Pexels photo 41329784 | HVAC water damage (hero) |
 | wall-mounted-mini-split-air-conditioner(.webp, -800) | Pexels photo 38788452 | HVAC water damage (mini-split) |
+| wrapping-dishes-in-moving-box(.webp, -800) | Pexels photo 7203848 | Contents restoration (hero) |
+| labeling-packed-moving-boxes(.webp, -800) | Pexels photo 7203964 | Contents restoration (inventory) |
 | img/p/*.webp (230 files) | Pexels; IDs in each file name and in `src/photos.json` | One photo per state/city page, never reused; 104 held for future city pages |
 
 Pexels license: free to use, no attribution required. Credits are not shown on the site.
