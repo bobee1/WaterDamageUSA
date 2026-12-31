@@ -88,5 +88,10 @@
   "slug": "commercial-water-damage",
   "name": "Commercial water damage",
   "card": "Water damage cleanup for offices, stores, rentals and other business properties."
+ },
+ {
+  "slug": "condo-apartment-mobile-home-water-damage",
+  "name": "Condos, apartments & mobile homes",
+  "card": "Water damage in multi-unit buildings, rentals, mobile homes and older homes, coordinated end to end."
  }
 ]

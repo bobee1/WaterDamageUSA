@@ -313,7 +313,7 @@
 312,Commercial & Industrial Water Damage,Micro-service,Commercial services,Data center water damage,data center water damage,Service page,Build 12,data center water damage prevention,20,,
 313,Commercial & Industrial Water Damage,Micro-service,Commercial services,Business continuity,business continuity planning,No page (out of scope),,business continuity planning,2400,64,business consulting; mention in parent page from the water damage side
 314,Commercial & Industrial Water Damage,Sub-service,Pre-loss planning,,emergency response plan,Guide,Build 14,emergency response plan,720,45,
-315,Special Property Types,Service,,,water damage restoration,Service page,Build 8,water damage restoration,165000,63,"Hub for property types; primary keyword 'water damage in condos, apartments and mobile homes' (home page keeps 'water damage restoration')"
+315,Special Property Types,Service,,,water damage restoration,Service page,Built 8.2,water damage restoration,165000,63,"/services/condo-apartment-mobile-home-water-damage/ (hub; home page keeps ""water damage restoration"")"
 316,Special Property Types,Sub-service,Condos & multi-unit,,condo water damage,Service page,Build 10,condo insurance coverage for water damage,590,5,
 317,Special Property Types,Micro-service,Condos & multi-unit,Leak from unit above,water leak from upstairs neighbor,Guide,Build 18,water leak from upstairs neighbor,20,8,
 318,Special Property Types,Micro-service,Condos & multi-unit,Apartment water damage,apartment water damage,Service page,Build 10,water damage in apartment,210,12,
